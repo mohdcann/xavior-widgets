@@ -1,0 +1,49 @@
+{
+ "id": "cpu-grafik",
+ "versi": 1,
+ "kategori": "sistem",
+ "nama": {
+  "id": "CPU Grafik",
+  "en": "CPU Graph"
+ },
+ "ket": {
+  "id": "Riwayat beban prosesor 60 detik",
+  "en": "Processor load over 60 seconds"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "teks",
+   "isi": "CPU",
+   "x": 0.06,
+   "y": 0.1,
+   "w": 0.4,
+   "h": 0.2,
+   "ukuran": 0.14,
+   "tebal": true,
+   "warna": "cyan",
+   "rata": "kiri"
+  },
+  {
+   "jenis": "teks",
+   "isi": "{cpu.persen}",
+   "x": 0.5,
+   "y": 0.1,
+   "w": 0.44,
+   "h": 0.2,
+   "ukuran": 0.14,
+   "tebal": true,
+   "warna": "teks",
+   "rata": "kanan"
+  },
+  {
+   "jenis": "grafik",
+   "seri": "cpu",
+   "x": 0.04,
+   "y": 0.38,
+   "w": 0.92,
+   "h": 0.52,
+   "warna": "cyan"
+  }
+ ]
+}

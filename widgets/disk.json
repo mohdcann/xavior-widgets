@@ -1,0 +1,61 @@
+{
+ "id": "disk",
+ "versi": 1,
+ "kategori": "sistem",
+ "nama": {
+  "id": "Disk",
+  "en": "Disk"
+ },
+ "ket": {
+  "id": "Ruang bebas drive sistem",
+  "en": "Free space on the system drive"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "teks",
+   "isi": "Disk",
+   "x": 0.06,
+   "y": 0.12,
+   "w": 0.4,
+   "h": 0.2,
+   "ukuran": 0.14,
+   "tebal": true,
+   "warna": "jingga",
+   "rata": "kiri"
+  },
+  {
+   "jenis": "teks",
+   "isi": "{disk.bebas}",
+   "x": 0.06,
+   "y": 0.34,
+   "w": 0.88,
+   "h": 0.24,
+   "ukuran": 0.2,
+   "tebal": true,
+   "warna": "teks",
+   "rata": "kiri"
+  },
+  {
+   "jenis": "bilah",
+   "nilai": "disk",
+   "x": 0.06,
+   "y": 0.66,
+   "w": 0.88,
+   "h": 0.06,
+   "warna": "jingga"
+  },
+  {
+   "jenis": "teks",
+   "isi": "{disk.total}",
+   "x": 0.06,
+   "y": 0.76,
+   "w": 0.88,
+   "h": 0.16,
+   "ukuran": 0.1,
+   "tebal": false,
+   "warna": "redup",
+   "rata": "kiri"
+  }
+ ]
+}

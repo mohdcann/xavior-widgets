@@ -1,0 +1,47 @@
+{
+ "id": "musik-kendali",
+ "versi": 1,
+ "kategori": "musik",
+ "nama": {
+  "id": "Kendali Musik",
+  "en": "Music Controls"
+ },
+ "ket": {
+  "id": "Judul di tengah dan tombol besar",
+  "en": "Centered title with large buttons"
+ },
+ "latar": "musik",
+ "blok": [
+  {
+   "jenis": "teks",
+   "isi": "{musik.judul}",
+   "x": 0.06,
+   "y": 0.12,
+   "w": 0.88,
+   "h": 0.22,
+   "ukuran": 0.16,
+   "tebal": true,
+   "warna": "teks",
+   "rata": "tengah"
+  },
+  {
+   "jenis": "teks",
+   "isi": "{musik.artis}",
+   "x": 0.06,
+   "y": 0.33,
+   "w": 0.88,
+   "h": 0.17,
+   "ukuran": 0.12,
+   "tebal": false,
+   "warna": "redup",
+   "rata": "tengah"
+  },
+  {
+   "jenis": "kontrol",
+   "x": 0.22,
+   "y": 0.55,
+   "w": 0.56,
+   "h": 0.34
+  }
+ ]
+}

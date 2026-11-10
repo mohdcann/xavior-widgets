@@ -1,0 +1,51 @@
+{
+ "id": "cpu-cincin",
+ "versi": 1,
+ "kategori": "sistem",
+ "nama": {
+  "id": "CPU Cincin",
+  "en": "CPU Ring"
+ },
+ "ket": {
+  "id": "Beban prosesor dalam cincin",
+  "en": "Processor load as a ring"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "cincin",
+   "nilai": "cpu",
+   "teks": "{cpu.persen}",
+   "x": 0.04,
+   "y": 0.1,
+   "w": 0.3,
+   "h": 0.8,
+   "ukuran": 0.15,
+   "warna": "cyan"
+  },
+  {
+   "jenis": "teks",
+   "isi": "CPU",
+   "x": 0.38,
+   "y": 0.24,
+   "w": 0.58,
+   "h": 0.2,
+   "ukuran": 0.15,
+   "tebal": true,
+   "warna": "teks",
+   "rata": "kiri"
+  },
+  {
+   "jenis": "teks",
+   "isi": "{proses.1.nama}",
+   "x": 0.38,
+   "y": 0.48,
+   "w": 0.58,
+   "h": 0.17,
+   "ukuran": 0.11,
+   "tebal": false,
+   "warna": "redup",
+   "rata": "kiri"
+  }
+ ]
+}

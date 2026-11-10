@@ -1,0 +1,67 @@
+{
+ "id": "agenda-hari-ini",
+ "versi": 1,
+ "kategori": "kalender",
+ "nama": {
+  "id": "Agenda Hari Ini",
+  "en": "Today's Agenda"
+ },
+ "ket": {
+  "id": "Tanggal dan tiga agenda berikutnya",
+  "en": "Date and the next three events"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "teks",
+   "isi": "{tanggal.hari}",
+   "x": 0.03,
+   "y": 0.12,
+   "w": 0.22,
+   "h": 0.18,
+   "ukuran": 0.12,
+   "tebal": true,
+   "warna": "merah",
+   "rata": "tengah"
+  },
+  {
+   "jenis": "teks",
+   "isi": "{tanggal.tgl}",
+   "x": 0.03,
+   "y": 0.3,
+   "w": 0.22,
+   "h": 0.42,
+   "ukuran": 0.32,
+   "tebal": false,
+   "warna": "teks",
+   "rata": "tengah"
+  },
+  {
+   "jenis": "daftar",
+   "x": 0.28,
+   "y": 0.1,
+   "w": 0.68,
+   "h": 0.8,
+   "ukuran": 0.115,
+   "warna": "jingga",
+   "baris": [
+    {
+     "label": "{agenda.1.judul}",
+     "nilai": "{agenda.1.waktu}",
+     "garis": true
+    },
+    {
+     "label": "{agenda.2.judul}",
+     "nilai": "{agenda.2.waktu}",
+     "garis": true
+    },
+    {
+     "label": "{agenda.3.judul}",
+     "nilai": "{agenda.3.waktu}",
+     "garis": true
+    }
+   ]
+  }
+ ],
+ "tujuan": "calendar"
+}

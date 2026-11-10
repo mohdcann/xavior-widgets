@@ -1,0 +1,61 @@
+{
+ "id": "ram-bilah",
+ "versi": 1,
+ "kategori": "sistem",
+ "nama": {
+  "id": "RAM Bilah",
+  "en": "RAM Bar"
+ },
+ "ket": {
+  "id": "Memori terpakai dengan bilah",
+  "en": "Memory in use with a bar"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "teks",
+   "isi": "RAM",
+   "x": 0.06,
+   "y": 0.12,
+   "w": 0.4,
+   "h": 0.2,
+   "ukuran": 0.14,
+   "tebal": true,
+   "warna": "jingga",
+   "rata": "kiri"
+  },
+  {
+   "jenis": "teks",
+   "isi": "{ram.persen}",
+   "x": 0.5,
+   "y": 0.12,
+   "w": 0.44,
+   "h": 0.2,
+   "ukuran": 0.14,
+   "tebal": true,
+   "warna": "teks",
+   "rata": "kanan"
+  },
+  {
+   "jenis": "bilah",
+   "nilai": "ram",
+   "x": 0.06,
+   "y": 0.48,
+   "w": 0.88,
+   "h": 0.07,
+   "warna": "jingga"
+  },
+  {
+   "jenis": "teks",
+   "isi": "{ram.terpakai} / {ram.total}",
+   "x": 0.06,
+   "y": 0.66,
+   "w": 0.88,
+   "h": 0.18,
+   "ukuran": 0.11,
+   "tebal": false,
+   "warna": "redup",
+   "rata": "kiri"
+  }
+ ]
+}

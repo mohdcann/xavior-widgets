@@ -1,0 +1,61 @@
+{
+ "id": "cuaca-ringkas",
+ "versi": 1,
+ "kategori": "cuaca",
+ "nama": {
+  "id": "Cuaca Ringkas",
+  "en": "Compact Weather"
+ },
+ "ket": {
+  "id": "Suhu, kondisi, dan suhu tertinggi/terendah",
+  "en": "Temperature, conditions, and high/low"
+ },
+ "latar": "aksen",
+ "blok": [
+  {
+   "jenis": "teks",
+   "isi": "{cuaca.kota}",
+   "x": 0.06,
+   "y": 0.1,
+   "w": 0.6,
+   "h": 0.18,
+   "ukuran": 0.12,
+   "tebal": true,
+   "warna": "teks",
+   "rata": "kiri"
+  },
+  {
+   "jenis": "ikon",
+   "ikon": "cuaca",
+   "x": 0.72,
+   "y": 0.1,
+   "w": 0.22,
+   "h": 0.36
+  },
+  {
+   "jenis": "teks",
+   "isi": "{cuaca.suhu}",
+   "x": 0.05,
+   "y": 0.3,
+   "w": 0.6,
+   "h": 0.4,
+   "ukuran": 0.34,
+   "tebal": false,
+   "warna": "teks",
+   "rata": "kiri"
+  },
+  {
+   "jenis": "teks",
+   "isi": "{cuaca.kondisi}",
+   "x": 0.06,
+   "y": 0.74,
+   "w": 0.88,
+   "h": 0.17,
+   "ukuran": 0.1,
+   "tebal": false,
+   "warna": "redup",
+   "rata": "kiri"
+  }
+ ],
+ "tujuan": "weather"
+}

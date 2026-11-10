@@ -1,0 +1,63 @@
+{
+ "id": "musik-ringkas",
+ "versi": 1,
+ "kategori": "musik",
+ "nama": {
+  "id": "Musik Ringkas",
+  "en": "Compact Music"
+ },
+ "ket": {
+  "id": "Sampul, judul, progres, dan kontrol",
+  "en": "Artwork, title, progress, and controls"
+ },
+ "latar": "musik",
+ "blok": [
+  {
+   "jenis": "sampul",
+   "x": 0.04,
+   "y": 0.12,
+   "w": 0.26,
+   "h": 0.76
+  },
+  {
+   "jenis": "teks",
+   "isi": "{musik.judul}",
+   "x": 0.33,
+   "y": 0.12,
+   "w": 0.63,
+   "h": 0.2,
+   "ukuran": 0.16,
+   "tebal": true,
+   "warna": "teks",
+   "rata": "kiri"
+  },
+  {
+   "jenis": "teks",
+   "isi": "{musik.artis}",
+   "x": 0.33,
+   "y": 0.32,
+   "w": 0.63,
+   "h": 0.17,
+   "ukuran": 0.12,
+   "tebal": false,
+   "warna": "redup",
+   "rata": "kiri"
+  },
+  {
+   "jenis": "bilah",
+   "nilai": "musik",
+   "x": 0.33,
+   "y": 0.56,
+   "w": 0.6,
+   "h": 0.04,
+   "warna": "teks"
+  },
+  {
+   "jenis": "kontrol",
+   "x": 0.4,
+   "y": 0.64,
+   "w": 0.46,
+   "h": 0.28
+  }
+ ]
+}

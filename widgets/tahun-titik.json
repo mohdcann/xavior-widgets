@@ -1,0 +1,51 @@
+{
+ "id": "tahun-titik",
+ "versi": 1,
+ "kategori": "waktu",
+ "nama": {
+  "id": "Tahun dalam Titik",
+  "en": "Year in Dots"
+ },
+ "ket": {
+  "id": "Setiap titik satu bagian tahun yang sudah lewat",
+  "en": "Each dot is part of the year gone by"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "titik",
+   "nilai": "tahun",
+   "kolom": 26,
+   "baris": 5,
+   "x": 0.04,
+   "y": 0.08,
+   "w": 0.92,
+   "h": 0.6,
+   "warna": "aksen"
+  },
+  {
+   "jenis": "teks",
+   "isi": "{tanggal.tahun}",
+   "x": 0.06,
+   "y": 0.72,
+   "w": 0.4,
+   "h": 0.2,
+   "ukuran": 0.12,
+   "tebal": false,
+   "warna": "redup",
+   "rata": "kiri"
+  },
+  {
+   "jenis": "teks",
+   "isi": "{tahun.sisa} hari lagi",
+   "x": 0.46,
+   "y": 0.72,
+   "w": 0.48,
+   "h": 0.2,
+   "ukuran": 0.12,
+   "tebal": false,
+   "warna": "redup",
+   "rata": "kanan"
+  }
+ ]
+}

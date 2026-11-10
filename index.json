@@ -1,0 +1,995 @@
+{
+ "versi": 1,
+ "widget": [
+  {
+   "id": "musik-ringkas",
+   "versi": 1,
+   "kategori": "musik",
+   "nama": {
+    "id": "Musik Ringkas",
+    "en": "Compact Music"
+   },
+   "ket": {
+    "id": "Sampul, judul, progres, dan kontrol",
+    "en": "Artwork, title, progress, and controls"
+   },
+   "latar": "musik",
+   "blok": [
+    {
+     "jenis": "sampul",
+     "x": 0.04,
+     "y": 0.12,
+     "w": 0.26,
+     "h": 0.76
+    },
+    {
+     "jenis": "teks",
+     "isi": "{musik.judul}",
+     "x": 0.33,
+     "y": 0.12,
+     "w": 0.63,
+     "h": 0.2,
+     "ukuran": 0.16,
+     "tebal": true,
+     "warna": "teks",
+     "rata": "kiri"
+    },
+    {
+     "jenis": "teks",
+     "isi": "{musik.artis}",
+     "x": 0.33,
+     "y": 0.32,
+     "w": 0.63,
+     "h": 0.17,
+     "ukuran": 0.12,
+     "tebal": false,
+     "warna": "redup",
+     "rata": "kiri"
+    },
+    {
+     "jenis": "bilah",
+     "nilai": "musik",
+     "x": 0.33,
+     "y": 0.56,
+     "w": 0.6,
+     "h": 0.04,
+     "warna": "teks"
+    },
+    {
+     "jenis": "kontrol",
+     "x": 0.4,
+     "y": 0.64,
+     "w": 0.46,
+     "h": 0.28
+    }
+   ]
+  },
+  {
+   "id": "musik-waktu",
+   "versi": 1,
+   "kategori": "musik",
+   "nama": {
+    "id": "Musik dan Waktu",
+    "en": "Music and Time"
+   },
+   "ket": {
+    "id": "Judul lagu dengan posisi dan durasi",
+    "en": "Track title with position and length"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "sampul",
+     "x": 0.04,
+     "y": 0.12,
+     "w": 0.26,
+     "h": 0.76
+    },
+    {
+     "jenis": "teks",
+     "isi": "{musik.judul}",
+     "x": 0.33,
+     "y": 0.14,
+     "w": 0.63,
+     "h": 0.22,
+     "ukuran": 0.17,
+     "tebal": true,
+     "warna": "teks",
+     "rata": "kiri"
+    },
+    {
+     "jenis": "teks",
+     "isi": "{musik.artis}",
+     "x": 0.33,
+     "y": 0.36,
+     "w": 0.63,
+     "h": 0.18,
+     "ukuran": 0.13,
+     "tebal": false,
+     "warna": "redup",
+     "rata": "kiri"
+    },
+    {
+     "jenis": "teks",
+     "isi": "{musik.posisi}",
+     "x": 0.33,
+     "y": 0.62,
+     "w": 0.3,
+     "h": 0.16,
+     "ukuran": 0.11,
+     "tebal": false,
+     "warna": "redup",
+     "rata": "kiri"
+    },
+    {
+     "jenis": "teks",
+     "isi": "{musik.durasi}",
+     "x": 0.63,
+     "y": 0.62,
+     "w": 0.3,
+     "h": 0.16,
+     "ukuran": 0.11,
+     "tebal": false,
+     "warna": "redup",
+     "rata": "kanan"
+    },
+    {
+     "jenis": "bilah",
+     "nilai": "musik",
+     "x": 0.33,
+     "y": 0.8,
+     "w": 0.6,
+     "h": 0.04,
+     "warna": "musik"
+    }
+   ],
+   "tujuan": "music"
+  },
+  {
+   "id": "musik-kendali",
+   "versi": 1,
+   "kategori": "musik",
+   "nama": {
+    "id": "Kendali Musik",
+    "en": "Music Controls"
+   },
+   "ket": {
+    "id": "Judul di tengah dan tombol besar",
+    "en": "Centered title with large buttons"
+   },
+   "latar": "musik",
+   "blok": [
+    {
+     "jenis": "teks",
+     "isi": "{musik.judul}",
+     "x": 0.06,
+     "y": 0.12,
+     "w": 0.88,
+     "h": 0.22,
+     "ukuran": 0.16,
+     "tebal": true,
+     "warna": "teks",
+     "rata": "tengah"
+    },
+    {
+     "jenis": "teks",
+     "isi": "{musik.artis}",
+     "x": 0.06,
+     "y": 0.33,
+     "w": 0.88,
+     "h": 0.17,
+     "ukuran": 0.12,
+     "tebal": false,
+     "warna": "redup",
+     "rata": "tengah"
+    },
+    {
+     "jenis": "kontrol",
+     "x": 0.22,
+     "y": 0.55,
+     "w": 0.56,
+     "h": 0.34
+    }
+   ]
+  },
+  {
+   "id": "cpu-cincin",
+   "versi": 1,
+   "kategori": "sistem",
+   "nama": {
+    "id": "CPU Cincin",
+    "en": "CPU Ring"
+   },
+   "ket": {
+    "id": "Beban prosesor dalam cincin",
+    "en": "Processor load as a ring"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "cincin",
+     "nilai": "cpu",
+     "teks": "{cpu.persen}",
+     "x": 0.04,
+     "y": 0.1,
+     "w": 0.3,
+     "h": 0.8,
+     "ukuran": 0.15,
+     "warna": "cyan"
+    },
+    {
+     "jenis": "teks",
+     "isi": "CPU",
+     "x": 0.38,
+     "y": 0.24,
+     "w": 0.58,
+     "h": 0.2,
+     "ukuran": 0.15,
+     "tebal": true,
+     "warna": "teks",
+     "rata": "kiri"
+    },
+    {
+     "jenis": "teks",
+     "isi": "{proses.1.nama}",
+     "x": 0.38,
+     "y": 0.48,
+     "w": 0.58,
+     "h": 0.17,
+     "ukuran": 0.11,
+     "tebal": false,
+     "warna": "redup",
+     "rata": "kiri"
+    }
+   ]
+  },
+  {
+   "id": "ram-cincin",
+   "versi": 1,
+   "kategori": "sistem",
+   "nama": {
+    "id": "RAM Cincin",
+    "en": "RAM Ring"
+   },
+   "ket": {
+    "id": "Memori terpakai dalam cincin",
+    "en": "Memory in use as a ring"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "cincin",
+     "nilai": "ram",
+     "teks": "{ram.persen}",
+     "x": 0.04,
+     "y": 0.1,
+     "w": 0.3,
+     "h": 0.8,
+     "ukuran": 0.15,
+     "warna": "jingga"
+    },
+    {
+     "jenis": "teks",
+     "isi": "RAM",
+     "x": 0.38,
+     "y": 0.24,
+     "w": 0.58,
+     "h": 0.2,
+     "ukuran": 0.15,
+     "tebal": true,
+     "warna": "teks",
+     "rata": "kiri"
+    },
+    {
+     "jenis": "teks",
+     "isi": "{ram.terpakai}",
+     "x": 0.38,
+     "y": 0.48,
+     "w": 0.58,
+     "h": 0.17,
+     "ukuran": 0.11,
+     "tebal": false,
+     "warna": "redup",
+     "rata": "kiri"
+    }
+   ]
+  },
+  {
+   "id": "cpu-grafik",
+   "versi": 1,
+   "kategori": "sistem",
+   "nama": {
+    "id": "CPU Grafik",
+    "en": "CPU Graph"
+   },
+   "ket": {
+    "id": "Riwayat beban prosesor 60 detik",
+    "en": "Processor load over 60 seconds"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "teks",
+     "isi": "CPU",
+     "x": 0.06,
+     "y": 0.1,
+     "w": 0.4,
+     "h": 0.2,
+     "ukuran": 0.14,
+     "tebal": true,
+     "warna": "cyan",
+     "rata": "kiri"
+    },
+    {
+     "jenis": "teks",
+     "isi": "{cpu.persen}",
+     "x": 0.5,
+     "y": 0.1,
+     "w": 0.44,
+     "h": 0.2,
+     "ukuran": 0.14,
+     "tebal": true,
+     "warna": "teks",
+     "rata": "kanan"
+    },
+    {
+     "jenis": "grafik",
+     "seri": "cpu",
+     "x": 0.04,
+     "y": 0.38,
+     "w": 0.92,
+     "h": 0.52,
+     "warna": "cyan"
+    }
+   ]
+  },
+  {
+   "id": "ram-bilah",
+   "versi": 1,
+   "kategori": "sistem",
+   "nama": {
+    "id": "RAM Bilah",
+    "en": "RAM Bar"
+   },
+   "ket": {
+    "id": "Memori terpakai dengan bilah",
+    "en": "Memory in use with a bar"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "teks",
+     "isi": "RAM",
+     "x": 0.06,
+     "y": 0.12,
+     "w": 0.4,
+     "h": 0.2,
+     "ukuran": 0.14,
+     "tebal": true,
+     "warna": "jingga",
+     "rata": "kiri"
+    },
+    {
+     "jenis": "teks",
+     "isi": "{ram.persen}",
+     "x": 0.5,
+     "y": 0.12,
+     "w": 0.44,
+     "h": 0.2,
+     "ukuran": 0.14,
+     "tebal": true,
+     "warna": "teks",
+     "rata": "kanan"
+    },
+    {
+     "jenis": "bilah",
+     "nilai": "ram",
+     "x": 0.06,
+     "y": 0.48,
+     "w": 0.88,
+     "h": 0.07,
+     "warna": "jingga"
+    },
+    {
+     "jenis": "teks",
+     "isi": "{ram.terpakai} / {ram.total}",
+     "x": 0.06,
+     "y": 0.66,
+     "w": 0.88,
+     "h": 0.18,
+     "ukuran": 0.11,
+     "tebal": false,
+     "warna": "redup",
+     "rata": "kiri"
+    }
+   ]
+  },
+  {
+   "id": "jaringan",
+   "versi": 1,
+   "kategori": "sistem",
+   "nama": {
+    "id": "Jaringan",
+    "en": "Network"
+   },
+   "ket": {
+    "id": "Kecepatan unduh dan unggah",
+    "en": "Download and upload speed"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "teks",
+     "isi": "↓ {net.turun}",
+     "x": 0.06,
+     "y": 0.08,
+     "w": 0.88,
+     "h": 0.2,
+     "ukuran": 0.13,
+     "tebal": true,
+     "warna": "biru",
+     "rata": "kiri"
+    },
+    {
+     "jenis": "teks",
+     "isi": "↑ {net.naik}",
+     "x": 0.06,
+     "y": 0.28,
+     "w": 0.88,
+     "h": 0.2,
+     "ukuran": 0.13,
+     "tebal": true,
+     "warna": "cyan",
+     "rata": "kiri"
+    },
+    {
+     "jenis": "grafik",
+     "seri": "net",
+     "x": 0.04,
+     "y": 0.55,
+     "w": 0.92,
+     "h": 0.38,
+     "warna": "biru"
+    }
+   ]
+  },
+  {
+   "id": "disk",
+   "versi": 1,
+   "kategori": "sistem",
+   "nama": {
+    "id": "Disk",
+    "en": "Disk"
+   },
+   "ket": {
+    "id": "Ruang bebas drive sistem",
+    "en": "Free space on the system drive"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "teks",
+     "isi": "Disk",
+     "x": 0.06,
+     "y": 0.12,
+     "w": 0.4,
+     "h": 0.2,
+     "ukuran": 0.14,
+     "tebal": true,
+     "warna": "jingga",
+     "rata": "kiri"
+    },
+    {
+     "jenis": "teks",
+     "isi": "{disk.bebas}",
+     "x": 0.06,
+     "y": 0.34,
+     "w": 0.88,
+     "h": 0.24,
+     "ukuran": 0.2,
+     "tebal": true,
+     "warna": "teks",
+     "rata": "kiri"
+    },
+    {
+     "jenis": "bilah",
+     "nilai": "disk",
+     "x": 0.06,
+     "y": 0.66,
+     "w": 0.88,
+     "h": 0.06,
+     "warna": "jingga"
+    },
+    {
+     "jenis": "teks",
+     "isi": "{disk.total}",
+     "x": 0.06,
+     "y": 0.76,
+     "w": 0.88,
+     "h": 0.16,
+     "ukuran": 0.1,
+     "tebal": false,
+     "warna": "redup",
+     "rata": "kiri"
+    }
+   ]
+  },
+  {
+   "id": "proses-teratas",
+   "versi": 1,
+   "kategori": "sistem",
+   "nama": {
+    "id": "Proses Teratas",
+    "en": "Top Processes"
+   },
+   "ket": {
+    "id": "Tiga aplikasi yang paling banyak memakai memori",
+    "en": "The three apps using the most memory"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "daftar",
+     "x": 0.06,
+     "y": 0.1,
+     "w": 0.88,
+     "h": 0.8,
+     "ukuran": 0.13,
+     "baris": [
+      {
+       "label": "{proses.1.nama}",
+       "nilai": "{proses.1.ukuran}"
+      },
+      {
+       "label": "{proses.2.nama}",
+       "nilai": "{proses.2.ukuran}"
+      },
+      {
+       "label": "{proses.3.nama}",
+       "nilai": "{proses.3.ukuran}"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jam-besar",
+   "versi": 1,
+   "kategori": "waktu",
+   "nama": {
+    "id": "Jam Besar",
+    "en": "Big Clock"
+   },
+   "ket": {
+    "id": "Jam dan menit dalam dua panel",
+    "en": "Hours and minutes in two panels"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "kotak",
+     "x": 0.05,
+     "y": 0.1,
+     "w": 0.43,
+     "h": 0.8,
+     "alfa": 0.1,
+     "radius": 0.2
+    },
+    {
+     "jenis": "kotak",
+     "x": 0.52,
+     "y": 0.1,
+     "w": 0.43,
+     "h": 0.8,
+     "alfa": 0.1,
+     "radius": 0.2
+    },
+    {
+     "jenis": "teks",
+     "isi": "{jam.jam}",
+     "x": 0.05,
+     "y": 0.1,
+     "w": 0.43,
+     "h": 0.8,
+     "ukuran": 0.5,
+     "tebal": true,
+     "warna": "teks",
+     "rata": "tengah"
+    },
+    {
+     "jenis": "teks",
+     "isi": "{jam.menit}",
+     "x": 0.52,
+     "y": 0.1,
+     "w": 0.43,
+     "h": 0.8,
+     "ukuran": 0.5,
+     "tebal": true,
+     "warna": "teks",
+     "rata": "tengah"
+    }
+   ]
+  },
+  {
+   "id": "jam-analog",
+   "versi": 1,
+   "kategori": "waktu",
+   "nama": {
+    "id": "Jam Analog",
+    "en": "Analog Clock"
+   },
+   "ket": {
+    "id": "Jam berjarum dengan tanggal",
+    "en": "Clock hands with the date"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "jam",
+     "x": 0.04,
+     "y": 0.08,
+     "w": 0.3,
+     "h": 0.84,
+     "gaya": "terang"
+    },
+    {
+     "jenis": "teks",
+     "isi": "{tanggal.harip}",
+     "x": 0.38,
+     "y": 0.22,
+     "w": 0.58,
+     "h": 0.2,
+     "ukuran": 0.13,
+     "tebal": true,
+     "warna": "merah",
+     "rata": "kiri"
+    },
+    {
+     "jenis": "teks",
+     "isi": "{tanggal.tgl} {tanggal.bulan}",
+     "x": 0.38,
+     "y": 0.44,
+     "w": 0.58,
+     "h": 0.3,
+     "ukuran": 0.24,
+     "tebal": false,
+     "warna": "teks",
+     "rata": "kiri"
+    }
+   ],
+   "tujuan": "calendar"
+  },
+  {
+   "id": "tahun-titik",
+   "versi": 1,
+   "kategori": "waktu",
+   "nama": {
+    "id": "Tahun dalam Titik",
+    "en": "Year in Dots"
+   },
+   "ket": {
+    "id": "Setiap titik satu bagian tahun yang sudah lewat",
+    "en": "Each dot is part of the year gone by"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "titik",
+     "nilai": "tahun",
+     "kolom": 26,
+     "baris": 5,
+     "x": 0.04,
+     "y": 0.08,
+     "w": 0.92,
+     "h": 0.6,
+     "warna": "aksen"
+    },
+    {
+     "jenis": "teks",
+     "isi": "{tanggal.tahun}",
+     "x": 0.06,
+     "y": 0.72,
+     "w": 0.4,
+     "h": 0.2,
+     "ukuran": 0.12,
+     "tebal": false,
+     "warna": "redup",
+     "rata": "kiri"
+    },
+    {
+     "jenis": "teks",
+     "isi": "{tahun.sisa} hari lagi",
+     "x": 0.46,
+     "y": 0.72,
+     "w": 0.48,
+     "h": 0.2,
+     "ukuran": 0.12,
+     "tebal": false,
+     "warna": "redup",
+     "rata": "kanan"
+    }
+   ]
+  },
+  {
+   "id": "bulan-titik",
+   "versi": 1,
+   "kategori": "waktu",
+   "nama": {
+    "id": "Bulan dalam Titik",
+    "en": "Month in Dots"
+   },
+   "ket": {
+    "id": "Hari-hari bulan ini dalam titik",
+    "en": "This month's days as dots"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "titik",
+     "nilai": "bulan",
+     "kolom": 16,
+     "baris": 2,
+     "x": 0.04,
+     "y": 0.12,
+     "w": 0.92,
+     "h": 0.5,
+     "warna": "aksen"
+    },
+    {
+     "jenis": "teks",
+     "isi": "{tanggal.bulan}",
+     "x": 0.06,
+     "y": 0.7,
+     "w": 0.4,
+     "h": 0.2,
+     "ukuran": 0.12,
+     "tebal": false,
+     "warna": "redup",
+     "rata": "kiri"
+    },
+    {
+     "jenis": "teks",
+     "isi": "{bulan.sisa} hari lagi",
+     "x": 0.46,
+     "y": 0.7,
+     "w": 0.48,
+     "h": 0.2,
+     "ukuran": 0.12,
+     "tebal": false,
+     "warna": "redup",
+     "rata": "kanan"
+    }
+   ]
+  },
+  {
+   "id": "pomodoro",
+   "versi": 1,
+   "kategori": "waktu",
+   "nama": {
+    "id": "Pomodoro",
+    "en": "Pomodoro"
+   },
+   "ket": {
+    "id": "Sisa waktu fokus dengan cincin",
+    "en": "Focus time left with a ring"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "cincin",
+     "nilai": "fokus",
+     "x": 0.04,
+     "y": 0.12,
+     "w": 0.28,
+     "h": 0.76,
+     "warna": "jingga",
+     "tebal": 0.09
+    },
+    {
+     "jenis": "teks",
+     "isi": "{fokus.status}",
+     "x": 0.36,
+     "y": 0.14,
+     "w": 0.6,
+     "h": 0.2,
+     "ukuran": 0.13,
+     "tebal": true,
+     "warna": "jingga",
+     "rata": "kiri"
+    },
+    {
+     "jenis": "teks",
+     "isi": "{fokus.sisa}",
+     "x": 0.36,
+     "y": 0.36,
+     "w": 0.6,
+     "h": 0.44,
+     "ukuran": 0.36,
+     "tebal": false,
+     "warna": "teks",
+     "rata": "kiri"
+    }
+   ],
+   "tujuan": "timer"
+  },
+  {
+   "id": "agenda-hari-ini",
+   "versi": 1,
+   "kategori": "kalender",
+   "nama": {
+    "id": "Agenda Hari Ini",
+    "en": "Today's Agenda"
+   },
+   "ket": {
+    "id": "Tanggal dan tiga agenda berikutnya",
+    "en": "Date and the next three events"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "teks",
+     "isi": "{tanggal.hari}",
+     "x": 0.03,
+     "y": 0.12,
+     "w": 0.22,
+     "h": 0.18,
+     "ukuran": 0.12,
+     "tebal": true,
+     "warna": "merah",
+     "rata": "tengah"
+    },
+    {
+     "jenis": "teks",
+     "isi": "{tanggal.tgl}",
+     "x": 0.03,
+     "y": 0.3,
+     "w": 0.22,
+     "h": 0.42,
+     "ukuran": 0.32,
+     "tebal": false,
+     "warna": "teks",
+     "rata": "tengah"
+    },
+    {
+     "jenis": "daftar",
+     "x": 0.28,
+     "y": 0.1,
+     "w": 0.68,
+     "h": 0.8,
+     "ukuran": 0.115,
+     "warna": "jingga",
+     "baris": [
+      {
+       "label": "{agenda.1.judul}",
+       "nilai": "{agenda.1.waktu}",
+       "garis": true
+      },
+      {
+       "label": "{agenda.2.judul}",
+       "nilai": "{agenda.2.waktu}",
+       "garis": true
+      },
+      {
+       "label": "{agenda.3.judul}",
+       "nilai": "{agenda.3.waktu}",
+       "garis": true
+      }
+     ]
+    }
+   ],
+   "tujuan": "calendar"
+  },
+  {
+   "id": "cuaca-ringkas",
+   "versi": 1,
+   "kategori": "cuaca",
+   "nama": {
+    "id": "Cuaca Ringkas",
+    "en": "Compact Weather"
+   },
+   "ket": {
+    "id": "Suhu, kondisi, dan suhu tertinggi/terendah",
+    "en": "Temperature, conditions, and high/low"
+   },
+   "latar": "aksen",
+   "blok": [
+    {
+     "jenis": "teks",
+     "isi": "{cuaca.kota}",
+     "x": 0.06,
+     "y": 0.1,
+     "w": 0.6,
+     "h": 0.18,
+     "ukuran": 0.12,
+     "tebal": true,
+     "warna": "teks",
+     "rata": "kiri"
+    },
+    {
+     "jenis": "ikon",
+     "ikon": "cuaca",
+     "x": 0.72,
+     "y": 0.1,
+     "w": 0.22,
+     "h": 0.36
+    },
+    {
+     "jenis": "teks",
+     "isi": "{cuaca.suhu}",
+     "x": 0.05,
+     "y": 0.3,
+     "w": 0.6,
+     "h": 0.4,
+     "ukuran": 0.34,
+     "tebal": false,
+     "warna": "teks",
+     "rata": "kiri"
+    },
+    {
+     "jenis": "teks",
+     "isi": "{cuaca.kondisi}",
+     "x": 0.06,
+     "y": 0.74,
+     "w": 0.88,
+     "h": 0.17,
+     "ukuran": 0.1,
+     "tebal": false,
+     "warna": "redup",
+     "rata": "kiri"
+    }
+   ],
+   "tujuan": "weather"
+  },
+  {
+   "id": "cuaca-rinci",
+   "versi": 1,
+   "kategori": "cuaca",
+   "nama": {
+    "id": "Cuaca Rinci",
+    "en": "Weather Details"
+   },
+   "ket": {
+    "id": "Terasa, kelembapan, dan angin",
+    "en": "Feels like, humidity, and wind"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "teks",
+     "isi": "{cuaca.suhu}",
+     "x": 0.03,
+     "y": 0.2,
+     "w": 0.32,
+     "h": 0.6,
+     "ukuran": 0.3,
+     "tebal": true,
+     "warna": "teks",
+     "rata": "tengah"
+    },
+    {
+     "jenis": "daftar",
+     "x": 0.38,
+     "y": 0.12,
+     "w": 0.56,
+     "h": 0.76,
+     "ukuran": 0.12,
+     "baris": [
+      {
+       "label": "Terasa",
+       "nilai": "{cuaca.terasa}"
+      },
+      {
+       "label": "Lembap",
+       "nilai": "{cuaca.lembap}"
+      },
+      {
+       "label": "Angin",
+       "nilai": "{cuaca.angin}"
+      }
+     ]
+    }
+   ],
+   "tujuan": "weather"
+  }
+ ]
+}

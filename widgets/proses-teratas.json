@@ -1,0 +1,38 @@
+{
+ "id": "proses-teratas",
+ "versi": 1,
+ "kategori": "sistem",
+ "nama": {
+  "id": "Proses Teratas",
+  "en": "Top Processes"
+ },
+ "ket": {
+  "id": "Tiga aplikasi yang paling banyak memakai memori",
+  "en": "The three apps using the most memory"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "daftar",
+   "x": 0.06,
+   "y": 0.1,
+   "w": 0.88,
+   "h": 0.8,
+   "ukuran": 0.13,
+   "baris": [
+    {
+     "label": "{proses.1.nama}",
+     "nilai": "{proses.1.ukuran}"
+    },
+    {
+     "label": "{proses.2.nama}",
+     "nilai": "{proses.2.ukuran}"
+    },
+    {
+     "label": "{proses.3.nama}",
+     "nilai": "{proses.3.ukuran}"
+    }
+   ]
+  }
+ ]
+}

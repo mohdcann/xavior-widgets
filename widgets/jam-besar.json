@@ -1,0 +1,58 @@
+{
+ "id": "jam-besar",
+ "versi": 1,
+ "kategori": "waktu",
+ "nama": {
+  "id": "Jam Besar",
+  "en": "Big Clock"
+ },
+ "ket": {
+  "id": "Jam dan menit dalam dua panel",
+  "en": "Hours and minutes in two panels"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "kotak",
+   "x": 0.05,
+   "y": 0.1,
+   "w": 0.43,
+   "h": 0.8,
+   "alfa": 0.1,
+   "radius": 0.2
+  },
+  {
+   "jenis": "kotak",
+   "x": 0.52,
+   "y": 0.1,
+   "w": 0.43,
+   "h": 0.8,
+   "alfa": 0.1,
+   "radius": 0.2
+  },
+  {
+   "jenis": "teks",
+   "isi": "{jam.jam}",
+   "x": 0.05,
+   "y": 0.1,
+   "w": 0.43,
+   "h": 0.8,
+   "ukuran": 0.5,
+   "tebal": true,
+   "warna": "teks",
+   "rata": "tengah"
+  },
+  {
+   "jenis": "teks",
+   "isi": "{jam.menit}",
+   "x": 0.52,
+   "y": 0.1,
+   "w": 0.43,
+   "h": 0.8,
+   "ukuran": 0.5,
+   "tebal": true,
+   "warna": "teks",
+   "rata": "tengah"
+  }
+ ]
+}

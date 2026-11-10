@@ -1,0 +1,49 @@
+{
+ "id": "jaringan",
+ "versi": 1,
+ "kategori": "sistem",
+ "nama": {
+  "id": "Jaringan",
+  "en": "Network"
+ },
+ "ket": {
+  "id": "Kecepatan unduh dan unggah",
+  "en": "Download and upload speed"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "teks",
+   "isi": "↓ {net.turun}",
+   "x": 0.06,
+   "y": 0.08,
+   "w": 0.88,
+   "h": 0.2,
+   "ukuran": 0.13,
+   "tebal": true,
+   "warna": "biru",
+   "rata": "kiri"
+  },
+  {
+   "jenis": "teks",
+   "isi": "↑ {net.naik}",
+   "x": 0.06,
+   "y": 0.28,
+   "w": 0.88,
+   "h": 0.2,
+   "ukuran": 0.13,
+   "tebal": true,
+   "warna": "cyan",
+   "rata": "kiri"
+  },
+  {
+   "jenis": "grafik",
+   "seri": "net",
+   "x": 0.04,
+   "y": 0.55,
+   "w": 0.92,
+   "h": 0.38,
+   "warna": "biru"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "id": "jam-analog",
+ "versi": 1,
+ "kategori": "waktu",
+ "nama": {
+  "id": "Jam Analog",
+  "en": "Analog Clock"
+ },
+ "ket": {
+  "id": "Jam berjarum dengan tanggal",
+  "en": "Clock hands with the date"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "jam",
+   "x": 0.04,
+   "y": 0.08,
+   "w": 0.3,
+   "h": 0.84,
+   "gaya": "terang"
+  },
+  {
+   "jenis": "teks",
+   "isi": "{tanggal.harip}",
+   "x": 0.38,
+   "y": 0.22,
+   "w": 0.58,
+   "h": 0.2,
+   "ukuran": 0.13,
+   "tebal": true,
+   "warna": "merah",
+   "rata": "kiri"
+  },
+  {
+   "jenis": "teks",
+   "isi": "{tanggal.tgl} {tanggal.bulan}",
+   "x": 0.38,
+   "y": 0.44,
+   "w": 0.58,
+   "h": 0.3,
+   "ukuran": 0.24,
+   "tebal": false,
+   "warna": "teks",
+   "rata": "kiri"
+  }
+ ],
+ "tujuan": "calendar"
+}

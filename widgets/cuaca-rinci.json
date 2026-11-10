@@ -1,0 +1,51 @@
+{
+ "id": "cuaca-rinci",
+ "versi": 1,
+ "kategori": "cuaca",
+ "nama": {
+  "id": "Cuaca Rinci",
+  "en": "Weather Details"
+ },
+ "ket": {
+  "id": "Terasa, kelembapan, dan angin",
+  "en": "Feels like, humidity, and wind"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "teks",
+   "isi": "{cuaca.suhu}",
+   "x": 0.03,
+   "y": 0.2,
+   "w": 0.32,
+   "h": 0.6,
+   "ukuran": 0.3,
+   "tebal": true,
+   "warna": "teks",
+   "rata": "tengah"
+  },
+  {
+   "jenis": "daftar",
+   "x": 0.38,
+   "y": 0.12,
+   "w": 0.56,
+   "h": 0.76,
+   "ukuran": 0.12,
+   "baris": [
+    {
+     "label": "Terasa",
+     "nilai": "{cuaca.terasa}"
+    },
+    {
+     "label": "Lembap",
+     "nilai": "{cuaca.lembap}"
+    },
+    {
+     "label": "Angin",
+     "nilai": "{cuaca.angin}"
+    }
+   ]
+  }
+ ],
+ "tujuan": "weather"
+}
