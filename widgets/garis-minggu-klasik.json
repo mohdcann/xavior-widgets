@@ -1,0 +1,30 @@
+{
+ "id": "garis-minggu-klasik",
+ "versi": 1,
+ "kategori": "kalender",
+ "nama": {
+  "id": "Garis Minggu · Klasik",
+  "en": "Week Line · Classic"
+ },
+ "ket": {
+  "id": "Bulan besar, deret minggu, dan acara berikut",
+  "en": "Big month, week strip, and next event"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "bawaan",
+   "id": "calgaris-klasik",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "tujuan": "calendar",
+ "bawaan": "2x1",
+ "ukuranSah": [
+  "2x1",
+  "2x2"
+ ]
+}

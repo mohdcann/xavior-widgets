@@ -1,0 +1,29 @@
+{
+ "id": "jam-tipografi",
+ "versi": 1,
+ "kategori": "waktu",
+ "nama": {
+  "id": "Jam Tipografi",
+  "en": "Typographic Clock"
+ },
+ "ket": {
+  "id": "Jam besar bertipografi editorial kontras tinggi",
+  "en": "High-contrast editorial typographic clock"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "bawaan",
+   "id": "typoclock",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "bawaan": "1x1",
+ "ukuranSah": [
+  "1x1",
+  "2x1"
+ ]
+}

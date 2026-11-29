@@ -1,0 +1,30 @@
+{
+ "id": "suara-ambien",
+ "versi": 1,
+ "kategori": "musik",
+ "nama": {
+  "id": "Suara Ambien",
+  "en": "Ambient Sound"
+ },
+ "ket": {
+  "id": "Putar suara hujan, kafe, dan fokus cepat",
+  "en": "Quick ambient rain, cafe, and focus audio"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "bawaan",
+   "id": "ambient",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "tujuan": "timer",
+ "bawaan": "2x1",
+ "ukuranSah": [
+  "1x1",
+  "2x1"
+ ]
+}

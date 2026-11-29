@@ -1,0 +1,30 @@
+{
+ "id": "garis-minggu-agenda",
+ "versi": 1,
+ "kategori": "kalender",
+ "nama": {
+  "id": "Garis Minggu · Agenda",
+  "en": "Week Line · Agenda"
+ },
+ "ket": {
+  "id": "Deret minggu dengan daftar acara hari terpilih",
+  "en": "Week strip with the selected day's events"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "bawaan",
+   "id": "calgaris-agenda",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "tujuan": "calendar",
+ "bawaan": "2x1",
+ "ukuranSah": [
+  "2x1",
+  "2x2"
+ ]
+}

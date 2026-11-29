@@ -1,0 +1,30 @@
+{
+ "id": "cuaca-horizon",
+ "versi": 1,
+ "kategori": "cuaca",
+ "nama": {
+  "id": "Cuaca Horizon",
+  "en": "Horizon Weather"
+ },
+ "ket": {
+  "id": "Prakiraan cuaca dengan lintasan matahari",
+  "en": "Weather forecast with sun horizon arc"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "bawaan",
+   "id": "wxhorizon",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "tujuan": "weather",
+ "bawaan": "2x1",
+ "ukuranSah": [
+  "2x1",
+  "2x2"
+ ]
+}

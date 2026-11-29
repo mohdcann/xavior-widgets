@@ -1,0 +1,14 @@
+{
+ "id": "tugas-C",
+ "saring": "tugas",
+ "grup": "tugas",
+ "nama": {
+  "id": "Satu Tugas di Depan",
+  "en": "One Task Up Front"
+ },
+ "ket": {
+  "id": "Tugas sekarang menonjol, antrean berikutnya di sampingnya",
+  "en": "The current task stands out, the queue sits beside it"
+ },
+ "versi": 1
+}

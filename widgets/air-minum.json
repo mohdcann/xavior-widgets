@@ -1,0 +1,30 @@
+{
+ "id": "air-minum",
+ "versi": 1,
+ "kategori": "waktu",
+ "nama": {
+  "id": "Air Minum",
+  "en": "Water Intake"
+ },
+ "ket": {
+  "id": "Target hidrasi harian & tambah gelas cepat",
+  "en": "Daily hydration goal & quick glass logger"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "bawaan",
+   "id": "water",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "tujuan": "water",
+ "bawaan": "1x1",
+ "ukuranSah": [
+  "1x1",
+  "2x1"
+ ]
+}

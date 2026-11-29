@@ -1,0 +1,30 @@
+{
+ "id": "jam-dunia",
+ "versi": 1,
+ "kategori": "waktu",
+ "nama": {
+  "id": "Jam Dunia",
+  "en": "World Clock"
+ },
+ "ket": {
+  "id": "Waktu lintas kota dunia secara langsung",
+  "en": "Live times across world cities"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "bawaan",
+   "id": "worldclock",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "tujuan": "timer",
+ "bawaan": "2x1",
+ "ukuranSah": [
+  "2x1",
+  "2x2"
+ ]
+}

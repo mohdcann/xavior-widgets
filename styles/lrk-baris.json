@@ -1,0 +1,14 @@
+{
+ "id": "lrk-baris",
+ "saring": "musik",
+ "grup": "lirik",
+ "nama": {
+  "id": "Baris Penuh",
+  "en": "Full Line"
+ },
+ "ket": {
+  "id": "Satu baris lirik menyala sekaligus",
+  "en": "A whole line of lyrics lights up at once"
+ },
+ "versi": 1
+}

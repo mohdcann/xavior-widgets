@@ -1,0 +1,29 @@
+{
+ "id": "monitor-cpu",
+ "versi": 1,
+ "kategori": "sistem",
+ "nama": {
+  "id": "Monitor CPU",
+  "en": "CPU Monitor"
+ },
+ "ket": {
+  "id": "Beban prosesor real-time dengan grafik",
+  "en": "Real-time processor load with sparkline"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "bawaan",
+   "id": "cpu",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "bawaan": "2x1",
+ "ukuranSah": [
+  "1x1",
+  "2x1"
+ ]
+}

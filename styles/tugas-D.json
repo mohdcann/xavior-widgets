@@ -1,0 +1,14 @@
+{
+ "id": "tugas-D",
+ "saring": "tugas",
+ "grup": "tugas",
+ "nama": {
+  "id": "Daftar dan Progres",
+  "en": "List and Progress"
+ },
+ "ket": {
+  "id": "Daftar centang biasa dengan bilah kemajuan di atas",
+  "en": "A plain checklist with a progress bar on top"
+ },
+ "versi": 1
+}

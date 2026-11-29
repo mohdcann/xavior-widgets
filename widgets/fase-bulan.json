@@ -1,0 +1,30 @@
+{
+ "id": "fase-bulan",
+ "versi": 1,
+ "kategori": "waktu",
+ "nama": {
+  "id": "Fase Bulan",
+  "en": "Moon Phase"
+ },
+ "ket": {
+  "id": "Iluminasi dan fase bulan hari ini",
+  "en": "Current moon phase and illumination"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "bawaan",
+   "id": "moon",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "tujuan": "weather",
+ "bawaan": "1x1",
+ "ukuranSah": [
+  "1x1",
+  "2x1"
+ ]
+}

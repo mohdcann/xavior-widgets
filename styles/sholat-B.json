@@ -1,0 +1,14 @@
+{
+ "id": "sholat-B",
+ "saring": "tugas",
+ "grup": "sholat",
+ "nama": {
+  "id": "Lima Kotak",
+  "en": "Five Tiles"
+ },
+ "ket": {
+  "id": "Lima kotak waktu sholat sejajar dengan ikonnya",
+  "en": "Five prayer tiles side by side, each with its own icon"
+ },
+ "versi": 1
+}

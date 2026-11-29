@@ -1,0 +1,30 @@
+{
+ "id": "sholat-berikutnya",
+ "versi": 1,
+ "kategori": "waktu",
+ "nama": {
+  "id": "Sholat Berikutnya",
+  "en": "Next Prayer"
+ },
+ "ket": {
+  "id": "Hitung mundur waktu sholat berikutnya",
+  "en": "Countdown to the next prayer time"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "bawaan",
+   "id": "prayer",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "tujuan": "prayer",
+ "bawaan": "2x1",
+ "ukuranSah": [
+  "2x1",
+  "2x2"
+ ]
+}

@@ -1,0 +1,286 @@
+{
+ "versi": 1,
+ "gaya": [
+  {
+   "id": "gikon-duotone",
+   "saring": "rumah",
+   "grup": "gikon",
+   "nama": {
+    "id": "Duotone Modern",
+    "en": "Modern Duotone"
+   },
+   "ket": {
+    "id": "Dua lapisan warna kontras dengan bayangan pastel lembut",
+    "en": "Dual depth layers with soft pastel backdrop tint"
+   },
+   "versi": 1
+  },
+  {
+   "id": "gikon-3d",
+   "saring": "rumah",
+   "grup": "gikon",
+   "nama": {
+    "id": "3D Penuh",
+    "en": "Full 3D"
+   },
+   "ket": {
+    "id": "Setiap halaman memakai ikon 3D berubin berwarna",
+    "en": "Every page uses a coloured 3D tile icon"
+   },
+   "versi": 1,
+   "pro": true
+  },
+  {
+   "id": "msk-warna",
+   "saring": "musik",
+   "grup": "musik",
+   "nama": {
+    "id": "Warna Sampul",
+    "en": "Cover Colour"
+   },
+   "ket": {
+    "id": "Gradasi tenang dari warna sampul album",
+    "en": "A calm gradient from the album cover colours"
+   },
+   "versi": 1
+  },
+  {
+   "id": "msk-latarfs",
+   "saring": "musik",
+   "grup": "musik-latar",
+   "nama": {
+    "id": "Album Art",
+    "en": "Album Art"
+   },
+   "ket": {
+    "id": "Sampul album buram yang digelapkan di latar musik & lirik",
+    "en": "Darkened blurred album cover background for music & lyrics"
+   },
+   "versi": 1
+  },
+  {
+   "id": "lrk-baris",
+   "saring": "musik",
+   "grup": "lirik",
+   "nama": {
+    "id": "Baris Penuh",
+    "en": "Full Line"
+   },
+   "ket": {
+    "id": "Satu baris lirik menyala sekaligus",
+    "en": "A whole line of lyrics lights up at once"
+   },
+   "versi": 1
+  },
+  {
+   "id": "wx-polos",
+   "saring": "cuaca",
+   "grup": "cuaca",
+   "nama": {
+    "id": "Warna Statis",
+    "en": "Static Colour"
+   },
+   "ket": {
+    "id": "Warna latar sesuai cuaca tanpa animasi",
+    "en": "Weather-matched background colour without animation"
+   },
+   "versi": 1
+  },
+  {
+   "id": "cal-week",
+   "saring": "cuaca",
+   "grup": "kalender",
+   "nama": {
+    "id": "Minggu",
+    "en": "Week"
+   },
+   "ket": {
+    "id": "Satu baris berisi tujuh hari minggu ini",
+    "en": "One row with the seven days of this week"
+   },
+   "versi": 1
+  },
+  {
+   "id": "cal-list",
+   "saring": "cuaca",
+   "grup": "kalender",
+   "nama": {
+    "id": "Daftar",
+    "en": "List"
+   },
+   "ket": {
+    "id": "Daftar kronologis agenda dan jadwal mendatang",
+    "en": "Chronological list of upcoming events and schedules"
+   },
+   "versi": 1
+  },
+  {
+   "id": "cal-line-klasik",
+   "saring": "cuaca",
+   "grup": "kalender",
+   "nama": {
+    "id": "Garis Minggu · Klasik",
+    "en": "Week Line · Classic"
+   },
+   "ket": {
+    "id": "Bulan besar, deret minggu, acara berikut",
+    "en": "Big month, week row, next event"
+   },
+   "versi": 1
+  },
+  {
+   "id": "cal-line-agenda",
+   "saring": "cuaca",
+   "grup": "kalender",
+   "nama": {
+    "id": "Garis Minggu · Agenda",
+    "en": "Week Line · Agenda"
+   },
+   "ket": {
+    "id": "Deret minggu dan acara hari terpilih",
+    "en": "Week row with the selected day's events"
+   },
+   "versi": 1
+  },
+  {
+   "id": "cal-line-kompak",
+   "saring": "cuaca",
+   "grup": "kalender",
+   "nama": {
+    "id": "Garis Minggu · Kompak",
+    "en": "Week Line · Compact"
+   },
+   "ket": {
+    "id": "Deret minggu dan kartu acara berikut",
+    "en": "Week row with a next-event card"
+   },
+   "versi": 1
+  },
+  {
+   "id": "sholat-B",
+   "saring": "tugas",
+   "grup": "sholat",
+   "nama": {
+    "id": "Lima Kotak",
+    "en": "Five Tiles"
+   },
+   "ket": {
+    "id": "Lima kotak waktu sholat sejajar dengan ikonnya",
+    "en": "Five prayer tiles side by side, each with its own icon"
+   },
+   "versi": 1
+  },
+  {
+   "id": "tugas-B",
+   "saring": "tugas",
+   "grup": "tugas",
+   "nama": {
+    "id": "Dua Kolom",
+    "en": "Two Columns"
+   },
+   "ket": {
+    "id": "Tugas yang belum di kiri, yang selesai di kanan",
+    "en": "Open tasks on the left, finished ones on the right"
+   },
+   "versi": 1
+  },
+  {
+   "id": "tugas-C",
+   "saring": "tugas",
+   "grup": "tugas",
+   "nama": {
+    "id": "Satu Tugas di Depan",
+    "en": "One Task Up Front"
+   },
+   "ket": {
+    "id": "Tugas sekarang menonjol, antrean berikutnya di sampingnya",
+    "en": "The current task stands out, the queue sits beside it"
+   },
+   "versi": 1
+  },
+  {
+   "id": "tugas-D",
+   "saring": "tugas",
+   "grup": "tugas",
+   "nama": {
+    "id": "Daftar dan Progres",
+    "en": "List and Progress"
+   },
+   "ket": {
+    "id": "Daftar centang biasa dengan bilah kemajuan di atas",
+    "en": "A plain checklist with a progress bar on top"
+   },
+   "versi": 1
+  },
+  {
+   "id": "note-B",
+   "saring": "tugas",
+   "grup": "catatan",
+   "nama": {
+    "id": "Kartu Kisi",
+    "en": "Card Grid"
+   },
+   "ket": {
+    "id": "Kisi dua kolom kartu catatan gelap dengan pita emas",
+    "en": "Two-column grid of dark note cards with a warm amber strip"
+   },
+   "versi": 1
+  },
+  {
+   "id": "note-C",
+   "saring": "tugas",
+   "grup": "catatan",
+   "nama": {
+    "id": "Panel Terpisah",
+    "en": "Split Reader"
+   },
+   "ket": {
+    "id": "Daftar ringkas di kiri dengan kanvas baca utuh di kanan",
+    "en": "Compact note list on the left with a full reading canvas"
+   },
+   "versi": 1
+  },
+  {
+   "id": "klip-A",
+   "saring": "rak",
+   "grup": "rak",
+   "nama": {
+    "id": "Tiga Kartu",
+    "en": "Three Cards"
+   },
+   "ket": {
+    "id": "Tiga kartu sejajar untuk berkas & klip",
+    "en": "Three side-by-side cards for files and clips"
+   },
+   "versi": 1
+  },
+  {
+   "id": "klip-B",
+   "saring": "rak",
+   "grup": "rak",
+   "nama": {
+    "id": "Baris Rapi",
+    "en": "Tidy Rows"
+   },
+   "ket": {
+    "id": "Baris rapi dengan berkas berbentuk kapsul",
+    "en": "Tidy rows with files as capsules"
+   },
+   "versi": 1
+  },
+  {
+   "id": "notif-B",
+   "saring": "rak",
+   "grup": "notif",
+   "nama": {
+    "id": "Tumpukan Kartu",
+    "en": "Stacked Cards"
+   },
+   "ket": {
+    "id": "Kartu bertumpuk dengan saring Semua atau Belum dibaca",
+    "en": "Stacked cards with an All or Unread filter"
+   },
+   "versi": 1
+  }
+ ]
+}

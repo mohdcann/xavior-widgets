@@ -1,0 +1,29 @@
+{
+ "id": "monitor-ram",
+ "versi": 1,
+ "kategori": "sistem",
+ "nama": {
+  "id": "Monitor RAM",
+  "en": "RAM Monitor"
+ },
+ "ket": {
+  "id": "Pemakaian memori sistem saat ini",
+  "en": "Live system memory usage meter"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "bawaan",
+   "id": "ram",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "bawaan": "2x1",
+ "ukuranSah": [
+  "1x1",
+  "2x1"
+ ]
+}

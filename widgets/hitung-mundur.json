@@ -1,0 +1,30 @@
+{
+ "id": "hitung-mundur",
+ "versi": 1,
+ "kategori": "waktu",
+ "nama": {
+  "id": "Hitung Mundur",
+  "en": "Countdown"
+ },
+ "ket": {
+  "id": "Hari tersisa menuju acara penting",
+  "en": "Days remaining until your target event"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "bawaan",
+   "id": "countdown",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "tujuan": "calendar",
+ "bawaan": "2x1",
+ "ukuranSah": [
+  "1x1",
+  "2x1"
+ ]
+}

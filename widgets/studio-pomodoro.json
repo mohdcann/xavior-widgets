@@ -1,0 +1,30 @@
+{
+ "id": "studio-pomodoro",
+ "versi": 1,
+ "kategori": "waktu",
+ "nama": {
+  "id": "Studio Pomodoro",
+  "en": "Pomodoro Studio"
+ },
+ "ket": {
+  "id": "Kontrol sesi fokus & istirahat lengkap",
+  "en": "Full focus and break Pomodoro controls"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "bawaan",
+   "id": "pomodoro",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "tujuan": "timer",
+ "bawaan": "2x2",
+ "ukuranSah": [
+  "2x1",
+  "2x2"
+ ]
+}

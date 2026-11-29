@@ -1,0 +1,14 @@
+{
+ "id": "note-C",
+ "saring": "tugas",
+ "grup": "catatan",
+ "nama": {
+  "id": "Panel Terpisah",
+  "en": "Split Reader"
+ },
+ "ket": {
+  "id": "Daftar ringkas di kiri dengan kanvas baca utuh di kanan",
+  "en": "Compact note list on the left with a full reading canvas"
+ },
+ "versi": 1
+}

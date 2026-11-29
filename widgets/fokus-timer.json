@@ -1,0 +1,30 @@
+{
+ "id": "fokus-timer",
+ "versi": 1,
+ "kategori": "waktu",
+ "nama": {
+  "id": "Timer Fokus",
+  "en": "Focus Timer"
+ },
+ "ket": {
+  "id": "Sisa waktu sesi fokus & tombol mulai cepat",
+  "en": "Active focus session countdown & quick start"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "bawaan",
+   "id": "focus",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "tujuan": "timer",
+ "bawaan": "2x1",
+ "ukuranSah": [
+  "1x1",
+  "2x1"
+ ]
+}

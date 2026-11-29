@@ -1,0 +1,14 @@
+{
+ "id": "cal-line-kompak",
+ "saring": "cuaca",
+ "grup": "kalender",
+ "nama": {
+  "id": "Garis Minggu · Kompak",
+  "en": "Week Line · Compact"
+ },
+ "ket": {
+  "id": "Deret minggu dan kartu acara berikut",
+  "en": "Week row with a next-event card"
+ },
+ "versi": 1
+}

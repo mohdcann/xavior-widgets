@@ -1,0 +1,30 @@
+{
+ "id": "kalender-jadwal",
+ "versi": 1,
+ "kategori": "kalender",
+ "nama": {
+  "id": "Kalender Jadwal",
+  "en": "Calendar Split"
+ },
+ "ket": {
+  "id": "Tanggal hari ini berdampingan dengan jadwal",
+  "en": "Today's date paired with upcoming schedule"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "bawaan",
+   "id": "calstrip",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "tujuan": "calendar",
+ "bawaan": "2x1",
+ "ukuranSah": [
+  "2x1",
+  "2x2"
+ ]
+}

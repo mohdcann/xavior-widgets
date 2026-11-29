@@ -1,0 +1,29 @@
+{
+ "id": "garis-minggu-kompak",
+ "versi": 1,
+ "kategori": "kalender",
+ "nama": {
+  "id": "Garis Minggu · Kompak",
+  "en": "Week Line · Compact"
+ },
+ "ket": {
+  "id": "Deret minggu ringkas dan kartu acara berikut",
+  "en": "Compact week strip with next-event card"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "bawaan",
+   "id": "calgaris-kompak",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "tujuan": "calendar",
+ "bawaan": "2x1",
+ "ukuranSah": [
+  "2x1"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "note-B",
+ "saring": "tugas",
+ "grup": "catatan",
+ "nama": {
+  "id": "Kartu Kisi",
+  "en": "Card Grid"
+ },
+ "ket": {
+  "id": "Kisi dua kolom kartu catatan gelap dengan pita emas",
+  "en": "Two-column grid of dark note cards with a warm amber strip"
+ },
+ "versi": 1
+}

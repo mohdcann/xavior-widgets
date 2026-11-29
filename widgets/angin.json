@@ -1,0 +1,30 @@
+{
+ "id": "angin",
+ "versi": 1,
+ "kategori": "cuaca",
+ "nama": {
+  "id": "Angin",
+  "en": "Wind"
+ },
+ "ket": {
+  "id": "Arah kompas dan kecepatan angin saat ini",
+  "en": "Live wind compass direction and speed"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "bawaan",
+   "id": "wind",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "tujuan": "weather",
+ "bawaan": "1x1",
+ "ukuranSah": [
+  "1x1",
+  "2x1"
+ ]
+}

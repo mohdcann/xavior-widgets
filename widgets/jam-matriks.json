@@ -1,0 +1,28 @@
+{
+ "id": "jam-matriks",
+ "versi": 1,
+ "kategori": "waktu",
+ "nama": {
+  "id": "Jam Matriks",
+  "en": "Dot-Matrix Clock"
+ },
+ "ket": {
+  "id": "Jam titik LED bergaya matriks modern",
+  "en": "Modern LED dot-matrix digital clock"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "bawaan",
+   "id": "dotclock",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "bawaan": "2x1",
+ "ukuranSah": [
+  "2x1"
+ ]
+}

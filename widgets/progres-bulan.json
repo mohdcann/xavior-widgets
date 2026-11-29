@@ -1,0 +1,29 @@
+{
+ "id": "progres-bulan",
+ "versi": 1,
+ "kategori": "waktu",
+ "nama": {
+  "id": "Progres Bulan",
+  "en": "Month Progress"
+ },
+ "ket": {
+  "id": "Persentase hari berjalan pada bulan ini",
+  "en": "Percentage of days elapsed this month"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "bawaan",
+   "id": "monthprog",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "bawaan": "2x1",
+ "ukuranSah": [
+  "1x1",
+  "2x1"
+ ]
+}

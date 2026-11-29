@@ -1,0 +1,14 @@
+{
+ "id": "cal-line-agenda",
+ "saring": "cuaca",
+ "grup": "kalender",
+ "nama": {
+  "id": "Garis Minggu · Agenda",
+  "en": "Week Line · Agenda"
+ },
+ "ket": {
+  "id": "Deret minggu dan acara hari terpilih",
+  "en": "Week row with the selected day's events"
+ },
+ "versi": 1
+}

@@ -1,0 +1,14 @@
+{
+ "id": "notif-B",
+ "saring": "rak",
+ "grup": "notif",
+ "nama": {
+  "id": "Tumpukan Kartu",
+  "en": "Stacked Cards"
+ },
+ "ket": {
+  "id": "Kartu bertumpuk dengan saring Semua atau Belum dibaca",
+  "en": "Stacked cards with an All or Unread filter"
+ },
+ "versi": 1
+}

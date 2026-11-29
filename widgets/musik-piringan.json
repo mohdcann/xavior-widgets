@@ -1,0 +1,31 @@
+{
+ "id": "musik-piringan",
+ "versi": 1,
+ "kategori": "musik",
+ "nama": {
+  "id": "Musik Piringan",
+  "en": "Vinyl Music"
+ },
+ "ket": {
+  "id": "Piringan hitam berputar dengan sampul album",
+  "en": "Spinning vinyl record with album artwork"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "bawaan",
+   "id": "vinyl",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "tujuan": "music",
+ "bawaan": "2x1",
+ "ukuranSah": [
+  "1x1",
+  "2x1",
+  "2x2"
+ ]
+}

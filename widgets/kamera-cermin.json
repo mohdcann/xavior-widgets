@@ -1,0 +1,30 @@
+{
+ "id": "kamera-cermin",
+ "versi": 1,
+ "kategori": "sistem",
+ "nama": {
+  "id": "Cermin Kamera",
+  "en": "Camera Mirror"
+ },
+ "ket": {
+  "id": "Pratinjau cepat webcam sebelum rapat",
+  "en": "Quick live webcam mirror before meetings"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "bawaan",
+   "id": "camera",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "bawaan": "2x2",
+ "ukuranSah": [
+  "1x1",
+  "2x1",
+  "2x2"
+ ]
+}

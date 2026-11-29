@@ -1,0 +1,15 @@
+{
+ "id": "gikon-3d",
+ "saring": "rumah",
+ "grup": "gikon",
+ "nama": {
+  "id": "3D Penuh",
+  "en": "Full 3D"
+ },
+ "ket": {
+  "id": "Setiap halaman memakai ikon 3D berubin berwarna",
+  "en": "Every page uses a coloured 3D tile icon"
+ },
+ "versi": 1,
+ "pro": true
+}

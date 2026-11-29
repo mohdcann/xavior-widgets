@@ -1,0 +1,29 @@
+{
+ "id": "jam-minimalis",
+ "versi": 1,
+ "kategori": "waktu",
+ "nama": {
+  "id": "Jam Minimalis",
+  "en": "Minimal Clock"
+ },
+ "ket": {
+  "id": "Jam analog minimalis berwajah bersih",
+  "en": "Clean minimalist analog clock face"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "bawaan",
+   "id": "minclock",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "bawaan": "1x1",
+ "ukuranSah": [
+  "1x1",
+  "2x2"
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "versi": 1,
+ "versi": 2,
  "widget": [
   {
    "id": "musik-ringkas",
@@ -990,6 +990,804 @@
     }
    ],
    "tujuan": "weather"
+  },
+  {
+   "id": "sholat-berikutnya",
+   "versi": 1,
+   "kategori": "waktu",
+   "nama": {
+    "id": "Sholat Berikutnya",
+    "en": "Next Prayer"
+   },
+   "ket": {
+    "id": "Hitung mundur waktu sholat berikutnya",
+    "en": "Countdown to the next prayer time"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "prayer",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "tujuan": "prayer",
+   "bawaan": "2x1",
+   "ukuranSah": [
+    "2x1",
+    "2x2"
+   ]
+  },
+  {
+   "id": "air-minum",
+   "versi": 1,
+   "kategori": "waktu",
+   "nama": {
+    "id": "Air Minum",
+    "en": "Water Intake"
+   },
+   "ket": {
+    "id": "Target hidrasi harian & tambah gelas cepat",
+    "en": "Daily hydration goal & quick glass logger"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "water",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "tujuan": "water",
+   "bawaan": "1x1",
+   "ukuranSah": [
+    "1x1",
+    "2x1"
+   ]
+  },
+  {
+   "id": "fokus-timer",
+   "versi": 1,
+   "kategori": "waktu",
+   "nama": {
+    "id": "Timer Fokus",
+    "en": "Focus Timer"
+   },
+   "ket": {
+    "id": "Sisa waktu sesi fokus & tombol mulai cepat",
+    "en": "Active focus session countdown & quick start"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "focus",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "tujuan": "timer",
+   "bawaan": "2x1",
+   "ukuranSah": [
+    "1x1",
+    "2x1"
+   ]
+  },
+  {
+   "id": "jam-dunia",
+   "versi": 1,
+   "kategori": "waktu",
+   "nama": {
+    "id": "Jam Dunia",
+    "en": "World Clock"
+   },
+   "ket": {
+    "id": "Waktu lintas kota dunia secara langsung",
+    "en": "Live times across world cities"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "worldclock",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "tujuan": "timer",
+   "bawaan": "2x1",
+   "ukuranSah": [
+    "2x1",
+    "2x2"
+   ]
+  },
+  {
+   "id": "fase-bulan",
+   "versi": 1,
+   "kategori": "waktu",
+   "nama": {
+    "id": "Fase Bulan",
+    "en": "Moon Phase"
+   },
+   "ket": {
+    "id": "Iluminasi dan fase bulan hari ini",
+    "en": "Current moon phase and illumination"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "moon",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "tujuan": "weather",
+   "bawaan": "1x1",
+   "ukuranSah": [
+    "1x1",
+    "2x1"
+   ]
+  },
+  {
+   "id": "hitung-mundur",
+   "versi": 1,
+   "kategori": "waktu",
+   "nama": {
+    "id": "Hitung Mundur",
+    "en": "Countdown"
+   },
+   "ket": {
+    "id": "Hari tersisa menuju acara penting",
+    "en": "Days remaining until your target event"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "countdown",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "tujuan": "calendar",
+   "bawaan": "2x1",
+   "ukuranSah": [
+    "1x1",
+    "2x1"
+   ]
+  },
+  {
+   "id": "jam-flip",
+   "versi": 1,
+   "kategori": "waktu",
+   "nama": {
+    "id": "Jam Flip",
+    "en": "Flip Clock"
+   },
+   "ket": {
+    "id": "Jam kartu flip klasik dua panel",
+    "en": "Classic split-flap flip clock"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "flipclock",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "bawaan": "2x1",
+   "ukuranSah": [
+    "2x1",
+    "2x2"
+   ]
+  },
+  {
+   "id": "jam-matriks",
+   "versi": 1,
+   "kategori": "waktu",
+   "nama": {
+    "id": "Jam Matriks",
+    "en": "Dot-Matrix Clock"
+   },
+   "ket": {
+    "id": "Jam titik LED bergaya matriks modern",
+    "en": "Modern LED dot-matrix digital clock"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "dotclock",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "bawaan": "2x1",
+   "ukuranSah": [
+    "2x1"
+   ]
+  },
+  {
+   "id": "jam-tipografi",
+   "versi": 1,
+   "kategori": "waktu",
+   "nama": {
+    "id": "Jam Tipografi",
+    "en": "Typographic Clock"
+   },
+   "ket": {
+    "id": "Jam besar bertipografi editorial kontras tinggi",
+    "en": "High-contrast editorial typographic clock"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "typoclock",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "bawaan": "1x1",
+   "ukuranSah": [
+    "1x1",
+    "2x1"
+   ]
+  },
+  {
+   "id": "jam-minimalis",
+   "versi": 1,
+   "kategori": "waktu",
+   "nama": {
+    "id": "Jam Minimalis",
+    "en": "Minimal Clock"
+   },
+   "ket": {
+    "id": "Jam analog minimalis berwajah bersih",
+    "en": "Clean minimalist analog clock face"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "minclock",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "bawaan": "1x1",
+   "ukuranSah": [
+    "1x1",
+    "2x2"
+   ]
+  },
+  {
+   "id": "progres-bulan",
+   "versi": 1,
+   "kategori": "waktu",
+   "nama": {
+    "id": "Progres Bulan",
+    "en": "Month Progress"
+   },
+   "ket": {
+    "id": "Persentase hari berjalan pada bulan ini",
+    "en": "Percentage of days elapsed this month"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "monthprog",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "bawaan": "2x1",
+   "ukuranSah": [
+    "1x1",
+    "2x1"
+   ]
+  },
+  {
+   "id": "progres-tahun",
+   "versi": 1,
+   "kategori": "waktu",
+   "nama": {
+    "id": "Progres Tahun",
+    "en": "Year Progress"
+   },
+   "ket": {
+    "id": "Persentase perjalanan tahun ini",
+    "en": "Percentage of the current year completed"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "yearprog",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "bawaan": "2x1",
+   "ukuranSah": [
+    "1x1",
+    "2x1"
+   ]
+  },
+  {
+   "id": "studio-pomodoro",
+   "versi": 1,
+   "kategori": "waktu",
+   "nama": {
+    "id": "Studio Pomodoro",
+    "en": "Pomodoro Studio"
+   },
+   "ket": {
+    "id": "Kontrol sesi fokus & istirahat lengkap",
+    "en": "Full focus and break Pomodoro controls"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "pomodoro",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "tujuan": "timer",
+   "bawaan": "2x2",
+   "ukuranSah": [
+    "2x1",
+    "2x2"
+   ]
+  },
+  {
+   "id": "kalender-jadwal",
+   "versi": 1,
+   "kategori": "kalender",
+   "nama": {
+    "id": "Kalender Jadwal",
+    "en": "Calendar Split"
+   },
+   "ket": {
+    "id": "Tanggal hari ini berdampingan dengan jadwal",
+    "en": "Today's date paired with upcoming schedule"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "calstrip",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "tujuan": "calendar",
+   "bawaan": "2x1",
+   "ukuranSah": [
+    "2x1",
+    "2x2"
+   ]
+  },
+  {
+   "id": "garis-minggu-klasik",
+   "versi": 1,
+   "kategori": "kalender",
+   "nama": {
+    "id": "Garis Minggu · Klasik",
+    "en": "Week Line · Classic"
+   },
+   "ket": {
+    "id": "Bulan besar, deret minggu, dan acara berikut",
+    "en": "Big month, week strip, and next event"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "calgaris-klasik",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "tujuan": "calendar",
+   "bawaan": "2x1",
+   "ukuranSah": [
+    "2x1",
+    "2x2"
+   ]
+  },
+  {
+   "id": "garis-minggu-agenda",
+   "versi": 1,
+   "kategori": "kalender",
+   "nama": {
+    "id": "Garis Minggu · Agenda",
+    "en": "Week Line · Agenda"
+   },
+   "ket": {
+    "id": "Deret minggu dengan daftar acara hari terpilih",
+    "en": "Week strip with the selected day's events"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "calgaris-agenda",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "tujuan": "calendar",
+   "bawaan": "2x1",
+   "ukuranSah": [
+    "2x1",
+    "2x2"
+   ]
+  },
+  {
+   "id": "garis-minggu-kompak",
+   "versi": 1,
+   "kategori": "kalender",
+   "nama": {
+    "id": "Garis Minggu · Kompak",
+    "en": "Week Line · Compact"
+   },
+   "ket": {
+    "id": "Deret minggu ringkas dan kartu acara berikut",
+    "en": "Compact week strip with next-event card"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "calgaris-kompak",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "tujuan": "calendar",
+   "bawaan": "2x1",
+   "ukuranSah": [
+    "2x1"
+   ]
+  },
+  {
+   "id": "cuaca-horizon",
+   "versi": 1,
+   "kategori": "cuaca",
+   "nama": {
+    "id": "Cuaca Horizon",
+    "en": "Horizon Weather"
+   },
+   "ket": {
+    "id": "Prakiraan cuaca dengan lintasan matahari",
+    "en": "Weather forecast with sun horizon arc"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "wxhorizon",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "tujuan": "weather",
+   "bawaan": "2x1",
+   "ukuranSah": [
+    "2x1",
+    "2x2"
+   ]
+  },
+  {
+   "id": "angin",
+   "versi": 1,
+   "kategori": "cuaca",
+   "nama": {
+    "id": "Angin",
+    "en": "Wind"
+   },
+   "ket": {
+    "id": "Arah kompas dan kecepatan angin saat ini",
+    "en": "Live wind compass direction and speed"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "wind",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "tujuan": "weather",
+   "bawaan": "1x1",
+   "ukuranSah": [
+    "1x1",
+    "2x1"
+   ]
+  },
+  {
+   "id": "musik-piringan",
+   "versi": 1,
+   "kategori": "musik",
+   "nama": {
+    "id": "Musik Piringan",
+    "en": "Vinyl Music"
+   },
+   "ket": {
+    "id": "Piringan hitam berputar dengan sampul album",
+    "en": "Spinning vinyl record with album artwork"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "vinyl",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "tujuan": "music",
+   "bawaan": "2x1",
+   "ukuranSah": [
+    "1x1",
+    "2x1",
+    "2x2"
+   ]
+  },
+  {
+   "id": "suara-ambien",
+   "versi": 1,
+   "kategori": "musik",
+   "nama": {
+    "id": "Suara Ambien",
+    "en": "Ambient Sound"
+   },
+   "ket": {
+    "id": "Putar suara hujan, kafe, dan fokus cepat",
+    "en": "Quick ambient rain, cafe, and focus audio"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "ambient",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "tujuan": "timer",
+   "bawaan": "2x1",
+   "ukuranSah": [
+    "1x1",
+    "2x1"
+   ]
+  },
+  {
+   "id": "kamera-cermin",
+   "versi": 1,
+   "kategori": "sistem",
+   "nama": {
+    "id": "Cermin Kamera",
+    "en": "Camera Mirror"
+   },
+   "ket": {
+    "id": "Pratinjau cepat webcam sebelum rapat",
+    "en": "Quick live webcam mirror before meetings"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "camera",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "bawaan": "2x2",
+   "ukuranSah": [
+    "1x1",
+    "2x1",
+    "2x2"
+   ]
+  },
+  {
+   "id": "monitor-cpu",
+   "versi": 1,
+   "kategori": "sistem",
+   "nama": {
+    "id": "Monitor CPU",
+    "en": "CPU Monitor"
+   },
+   "ket": {
+    "id": "Beban prosesor real-time dengan grafik",
+    "en": "Real-time processor load with sparkline"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "cpu",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "bawaan": "2x1",
+   "ukuranSah": [
+    "1x1",
+    "2x1"
+   ]
+  },
+  {
+   "id": "monitor-ram",
+   "versi": 1,
+   "kategori": "sistem",
+   "nama": {
+    "id": "Monitor RAM",
+    "en": "RAM Monitor"
+   },
+   "ket": {
+    "id": "Pemakaian memori sistem saat ini",
+    "en": "Live system memory usage meter"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "ram",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "bawaan": "2x1",
+   "ukuranSah": [
+    "1x1",
+    "2x1"
+   ]
+  },
+  {
+   "id": "penyimpanan-disk",
+   "versi": 1,
+   "kategori": "sistem",
+   "nama": {
+    "id": "Penyimpanan Disk",
+    "en": "Disk Storage"
+   },
+   "ket": {
+    "id": "Kapasitas ruang tersisa pada drive utama",
+    "en": "Available free space on your primary drive"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "disk",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "bawaan": "2x1",
+   "ukuranSah": [
+    "1x1",
+    "2x1"
+   ]
+  },
+  {
+   "id": "kecepatan-jaringan",
+   "versi": 1,
+   "kategori": "sistem",
+   "nama": {
+    "id": "Kecepatan Jaringan",
+    "en": "Network Speed"
+   },
+   "ket": {
+    "id": "Lalu lintas unduh dan unggah langsung",
+    "en": "Live download and upload throughput"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "net",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "bawaan": "2x1",
+   "ukuranSah": [
+    "1x1",
+    "2x1"
+   ]
+  },
+  {
+   "id": "aplikasi-teratas",
+   "versi": 1,
+   "kategori": "sistem",
+   "nama": {
+    "id": "Aplikasi Teratas",
+    "en": "Top Apps"
+   },
+   "ket": {
+    "id": "Aplikasi dengan pemakaian memori tertinggi",
+    "en": "Top applications by memory usage"
+   },
+   "latar": "kartu",
+   "blok": [
+    {
+     "jenis": "bawaan",
+     "id": "topapps",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.0,
+     "h": 1.0
+    }
+   ],
+   "bawaan": "2x2",
+   "ukuranSah": [
+    "2x1",
+    "2x2"
+   ]
   }
  ]
 }

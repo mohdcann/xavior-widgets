@@ -1,0 +1,14 @@
+{
+ "id": "msk-warna",
+ "saring": "musik",
+ "grup": "musik",
+ "nama": {
+  "id": "Warna Sampul",
+  "en": "Cover Colour"
+ },
+ "ket": {
+  "id": "Gradasi tenang dari warna sampul album",
+  "en": "A calm gradient from the album cover colours"
+ },
+ "versi": 1
+}

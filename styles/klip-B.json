@@ -1,0 +1,14 @@
+{
+ "id": "klip-B",
+ "saring": "rak",
+ "grup": "rak",
+ "nama": {
+  "id": "Baris Rapi",
+  "en": "Tidy Rows"
+ },
+ "ket": {
+  "id": "Baris rapi dengan berkas berbentuk kapsul",
+  "en": "Tidy rows with files as capsules"
+ },
+ "versi": 1
+}

@@ -1,0 +1,29 @@
+{
+ "id": "penyimpanan-disk",
+ "versi": 1,
+ "kategori": "sistem",
+ "nama": {
+  "id": "Penyimpanan Disk",
+  "en": "Disk Storage"
+ },
+ "ket": {
+  "id": "Kapasitas ruang tersisa pada drive utama",
+  "en": "Available free space on your primary drive"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "bawaan",
+   "id": "disk",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "bawaan": "2x1",
+ "ukuranSah": [
+  "1x1",
+  "2x1"
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "versi": 1,
+ "suara": [
+  {
+   "id": "jarvis",
+   "nama": "Jarvis",
+   "bahasa": "en",
+   "sumber": "Xavior",
+   "bawaan": true,
+   "onnx": "en_GB-jarvis_stealth-medium.onnx",
+   "warna": "#38BDF8",
+   "tag": {
+    "id": "Tegas & Cerdas",
+    "en": "Sharp & Intelligent"
+   },
+   "ket": {
+    "id": "Suara asisten Inggris bergaya Jarvis yang ikonik, tegas, dan berkarakter.",
+    "en": "Iconic British assistant voice with crisp, confident delivery."
+   },
+   "url": "https://github.com/mohdcann/xavior-widgets/releases/download/suara-paket/suara-jarvis-1.0.0.zip",
+   "contoh": "https://github.com/mohdcann/xavior-widgets/releases/download/suara-paket/contoh-jarvis.wav",
+   "ukuran": 58572271,
+   "sha256": "5a84b8c74ea2d722aba9b8141778ebeab2121f57aa4e801f837db8d456545470"
+  },
+  {
+   "id": "aura",
+   "nama": "Aura",
+   "bahasa": "id",
+   "sumber": "VALSUR",
+   "bawaan": false,
+   "onnx": "id_ID-xavior_aura-medium.onnx",
+   "warna": "#60A5FA",
+   "tag": {
+    "id": "Natural & Hangat",
+    "en": "Natural & Warm"
+   },
+   "ket": {
+    "id": "Suara standar VALSUR yang jernih, lembut, dan enak didengar setiap hari.",
+    "en": "Signature VALSUR voice: clear, warm, and comfortable for daily use."
+   },
+   "url": "https://github.com/mohdcann/xavior-widgets/releases/download/suara-paket/suara-aura-1.0.0.zip",
+   "contoh": "https://github.com/mohdcann/xavior-widgets/releases/download/suara-paket/contoh-aura.mp3",
+   "ukuran": 58494714,
+   "sha256": "2415e046721173744c652cdc00d6363212f66ce9eb15ac3450bc6b98c7b7efbd"
+  },
+  {
+   "id": "nova",
+   "nama": "Nova",
+   "bahasa": "id",
+   "sumber": "VALSUR",
+   "bawaan": false,
+   "onnx": "id_ID-vela_nova-medium.onnx",
+   "warna": "#A78BFA",
+   "tag": {
+    "id": "Modern & Jernih",
+    "en": "Modern & Crisp"
+   },
+   "ket": {
+    "id": "Artikulasi tajam dan modern, pas untuk informasi singkat dan cepat.",
+    "en": "Sharp modern articulation suited for concise briefings."
+   },
+   "url": "https://github.com/mohdcann/xavior-widgets/releases/download/suara-paket/suara-nova-1.0.0.zip",
+   "contoh": "https://github.com/mohdcann/xavior-widgets/releases/download/suara-paket/contoh-nova.mp3",
+   "ukuran": 58480151,
+   "sha256": "32074fdad368e066553cad75a4fc01ba65a051b8e305435bd65d2b1211d5c8ce"
+  },
+  {
+   "id": "piksel",
+   "nama": "Piksel",
+   "bahasa": "id",
+   "sumber": "VALSUR",
+   "bawaan": false,
+   "onnx": "id_ID-vela_piksel-medium.onnx",
+   "warna": "#34D399",
+   "tag": {
+    "id": "Presisi & Cepat",
+    "en": "Precise & Fast"
+   },
+   "ket": {
+    "id": "Tempo lincah dengan pengucapan teknis yang presisi.",
+    "en": "Brisk pacing with crisp, technical pronunciation."
+   },
+   "url": "https://github.com/mohdcann/xavior-widgets/releases/download/suara-paket/suara-piksel-1.0.0.zip",
+   "contoh": "https://github.com/mohdcann/xavior-widgets/releases/download/suara-paket/contoh-piksel.mp3",
+   "ukuran": 58489523,
+   "sha256": "54f3ff4216a63b94eaee8df1e8022f45fa2b6be3d4d1177f8bc96f539e1e2620"
+  },
+  {
+   "id": "lyra",
+   "nama": "Lyra",
+   "bahasa": "id",
+   "sumber": "VALSUR",
+   "bawaan": false,
+   "onnx": "id_ID-vela_lyra-medium.onnx",
+   "warna": "#F472B6",
+   "tag": {
+    "id": "Ceria & Ramah",
+    "en": "Cheerful & Friendly"
+   },
+   "ket": {
+    "id": "Intonasi ceria dan bersahabat untuk obrolan asisten sehari-hari.",
+    "en": "Upbeat, approachable tone for everyday assistant chats."
+   },
+   "url": "https://github.com/mohdcann/xavior-widgets/releases/download/suara-paket/suara-lyra-1.0.0.zip",
+   "contoh": "https://github.com/mohdcann/xavior-widgets/releases/download/suara-paket/contoh-lyra.mp3",
+   "ukuran": 58490199,
+   "sha256": "7b335e0e38ed9336e749cb21aeb07c35210cfc8b069b2908915536bb11370d63"
+  },
+  {
+   "id": "sora",
+   "nama": "Sora",
+   "bahasa": "id",
+   "sumber": "VALSUR",
+   "bawaan": false,
+   "onnx": "id_ID-vela_sora-medium.onnx",
+   "warna": "#22D3EE",
+   "tag": {
+    "id": "Melodis & Santai",
+    "en": "Melodic & Relaxed"
+   },
+   "ket": {
+    "id": "Alunan suara santai dan tenang untuk menemani fokus.",
+    "en": "Calm, melodic delivery tailored for focus sessions."
+   },
+   "url": "https://github.com/mohdcann/xavior-widgets/releases/download/suara-paket/suara-sora-1.0.0.zip",
+   "contoh": "https://github.com/mohdcann/xavior-widgets/releases/download/suara-paket/contoh-sora.mp3",
+   "ukuran": 58485515,
+   "sha256": "65a7bca7705bda0be8683515f2bf839004fc005a0f93914da3e3be7b0a6bfa4b"
+  },
+  {
+   "id": "mentari",
+   "nama": "Mentari",
+   "bahasa": "id",
+   "sumber": "VALSUR",
+   "bawaan": false,
+   "onnx": "id_ID-vela_mentari-medium.onnx",
+   "warna": "#FBBF24",
+   "tag": {
+    "id": "Terang & Semangat",
+    "en": "Bright & Energetic"
+   },
+   "ket": {
+    "id": "Karakter vokal cerah dan penuh semangat untuk pagi hari.",
+    "en": "Bright, energetic vocal character to kick-start your day."
+   },
+   "url": "https://github.com/mohdcann/xavior-widgets/releases/download/suara-paket/suara-mentari-1.0.0.zip",
+   "contoh": "https://github.com/mohdcann/xavior-widgets/releases/download/suara-paket/contoh-mentari.mp3",
+   "ukuran": 58565665,
+   "sha256": "2243ac502d22d44fa8223cf021ffedc34fff6321fd1c0e6da01911149ae98b45"
+  },
+  {
+   "id": "lintang",
+   "nama": "Lintang",
+   "bahasa": "id",
+   "sumber": "VALSUR",
+   "bawaan": false,
+   "onnx": "id_ID-vela_lintang-medium.onnx",
+   "warna": "#818CF8",
+   "tag": {
+    "id": "Berwibawa & Jelas",
+    "en": "Authoritative & Clear"
+   },
+   "ket": {
+    "id": "Vokal tegas dan berwibawa untuk laporan dan ringkasan penting.",
+    "en": "Confident, authoritative voice for reports and summaries."
+   },
+   "url": "https://github.com/mohdcann/xavior-widgets/releases/download/suara-paket/suara-lintang-1.0.0.zip",
+   "contoh": "https://github.com/mohdcann/xavior-widgets/releases/download/suara-paket/contoh-lintang.mp3",
+   "ukuran": 58639950,
+   "sha256": "cfac25a2ba2ed77d047f54ccb9df3f143a3ff149728938ca6a367b1748b6773b"
+  },
+  {
+   "id": "embun",
+   "nama": "Embun",
+   "bahasa": "id",
+   "sumber": "VALSUR",
+   "bawaan": false,
+   "onnx": "id_ID-vela_embun-medium.onnx",
+   "warna": "#2DD4BF",
+   "tag": {
+    "id": "Lembut & Tenang",
+    "en": "Soft & Soothing"
+   },
+   "ket": {
+    "id": "Vokal lembut menenangkan untuk bacaan malam dan pengingat.",
+    "en": "Gentle, soothing delivery ideal for evening reminders."
+   },
+   "url": "https://github.com/mohdcann/xavior-widgets/releases/download/suara-paket/suara-embun-1.0.0.zip",
+   "contoh": "https://github.com/mohdcann/xavior-widgets/releases/download/suara-paket/contoh-embun.mp3",
+   "ukuran": 58825238,
+   "sha256": "ed2976c0be000abd041dd90464e0f021cf2b3c860dd82937dfe7cd4ac90b40da"
+  }
+ ]
+}

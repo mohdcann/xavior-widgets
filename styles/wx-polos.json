@@ -1,0 +1,14 @@
+{
+ "id": "wx-polos",
+ "saring": "cuaca",
+ "grup": "cuaca",
+ "nama": {
+  "id": "Warna Statis",
+  "en": "Static Colour"
+ },
+ "ket": {
+  "id": "Warna latar sesuai cuaca tanpa animasi",
+  "en": "Weather-matched background colour without animation"
+ },
+ "versi": 1
+}

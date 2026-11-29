@@ -1,0 +1,14 @@
+{
+ "id": "cal-week",
+ "saring": "cuaca",
+ "grup": "kalender",
+ "nama": {
+  "id": "Minggu",
+  "en": "Week"
+ },
+ "ket": {
+  "id": "Satu baris berisi tujuh hari minggu ini",
+  "en": "One row with the seven days of this week"
+ },
+ "versi": 1
+}

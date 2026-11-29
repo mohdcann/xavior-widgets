@@ -1,0 +1,14 @@
+{
+ "id": "cal-list",
+ "saring": "cuaca",
+ "grup": "kalender",
+ "nama": {
+  "id": "Daftar",
+  "en": "List"
+ },
+ "ket": {
+  "id": "Daftar kronologis agenda dan jadwal mendatang",
+  "en": "Chronological list of upcoming events and schedules"
+ },
+ "versi": 1
+}

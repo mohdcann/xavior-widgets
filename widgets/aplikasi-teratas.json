@@ -1,0 +1,29 @@
+{
+ "id": "aplikasi-teratas",
+ "versi": 1,
+ "kategori": "sistem",
+ "nama": {
+  "id": "Aplikasi Teratas",
+  "en": "Top Apps"
+ },
+ "ket": {
+  "id": "Aplikasi dengan pemakaian memori tertinggi",
+  "en": "Top applications by memory usage"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "bawaan",
+   "id": "topapps",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "bawaan": "2x2",
+ "ukuranSah": [
+  "2x1",
+  "2x2"
+ ]
+}

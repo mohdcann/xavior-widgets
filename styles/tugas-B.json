@@ -1,0 +1,14 @@
+{
+ "id": "tugas-B",
+ "saring": "tugas",
+ "grup": "tugas",
+ "nama": {
+  "id": "Dua Kolom",
+  "en": "Two Columns"
+ },
+ "ket": {
+  "id": "Tugas yang belum di kiri, yang selesai di kanan",
+  "en": "Open tasks on the left, finished ones on the right"
+ },
+ "versi": 1
+}

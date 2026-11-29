@@ -1,0 +1,29 @@
+{
+ "id": "jam-flip",
+ "versi": 1,
+ "kategori": "waktu",
+ "nama": {
+  "id": "Jam Flip",
+  "en": "Flip Clock"
+ },
+ "ket": {
+  "id": "Jam kartu flip klasik dua panel",
+  "en": "Classic split-flap flip clock"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "bawaan",
+   "id": "flipclock",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "bawaan": "2x1",
+ "ukuranSah": [
+  "2x1",
+  "2x2"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "progres-tahun",
+ "versi": 1,
+ "kategori": "waktu",
+ "nama": {
+  "id": "Progres Tahun",
+  "en": "Year Progress"
+ },
+ "ket": {
+  "id": "Persentase perjalanan tahun ini",
+  "en": "Percentage of the current year completed"
+ },
+ "latar": "kartu",
+ "blok": [
+  {
+   "jenis": "bawaan",
+   "id": "yearprog",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "bawaan": "2x1",
+ "ukuranSah": [
+  "1x1",
+  "2x1"
+ ]
+}
