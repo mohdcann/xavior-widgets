@@ -1,0 +1,138 @@
+{
+  "id": "tanggal-biner",
+  "versi": 1,
+  "kategori": "kalender",
+  "nama": {
+    "id": "Tanggal Biner",
+    "en": "Binary Date",
+    "min": "Tangga Biner"
+  },
+  "ket": {
+    "id": "Tanggal, bulan, dan tahun dalam bilangan biner",
+    "en": "Day, month and year in binary",
+    "min": "Tangga, bulan, jo taun dalam angko biner"
+  },
+  "latar": "kartu",
+  "bawaan": "2x1",
+  "blok": [
+    {
+      "jenis": "teks",
+      "isi": {
+        "id": "TANGGAL BINER",
+        "en": "BINARY DATE",
+        "min": "TANGGA BINER"
+      },
+      "x": 0.06,
+      "y": 0.08,
+      "w": 0.6,
+      "h": 0.14,
+      "ukuran": 0.1,
+      "tebal": true,
+      "warna": "cyan",
+      "rata": "kiri"
+    },
+    {
+      "jenis": "teks",
+      "isi": "{tanggal.tgl} {tanggal.bulan}",
+      "x": 0.5,
+      "y": 0.08,
+      "w": 0.44,
+      "h": 0.14,
+      "ukuran": 0.1,
+      "tebal": false,
+      "warna": "redup",
+      "rata": "kanan"
+    },
+    {
+      "jenis": "teks",
+      "isi": {
+        "id": "Tgl",
+        "en": "Day",
+        "min": "Tgl"
+      },
+      "x": 0.06,
+      "y": 0.28,
+      "w": 0.2,
+      "h": 0.18,
+      "ukuran": 0.11,
+      "tebal": true,
+      "warna": "redup",
+      "rata": "kiri"
+    },
+    {
+      "jenis": "teks",
+      "isi": "{tanggal.biner}",
+      "x": 0.26,
+      "y": 0.26,
+      "w": 0.68,
+      "h": 0.22,
+      "ukuran": 0.17,
+      "tebal": true,
+      "warna": "teks",
+      "rata": "kanan"
+    },
+    {
+      "jenis": "teks",
+      "isi": {
+        "id": "Bln",
+        "en": "Mon",
+        "min": "Bln"
+      },
+      "x": 0.06,
+      "y": 0.5,
+      "w": 0.2,
+      "h": 0.18,
+      "ukuran": 0.11,
+      "tebal": true,
+      "warna": "redup",
+      "rata": "kiri"
+    },
+    {
+      "jenis": "teks",
+      "isi": "{bulan.biner}",
+      "x": 0.26,
+      "y": 0.48,
+      "w": 0.68,
+      "h": 0.22,
+      "ukuran": 0.17,
+      "tebal": true,
+      "warna": "teks",
+      "rata": "kanan"
+    },
+    {
+      "jenis": "teks",
+      "isi": {
+        "id": "Thn",
+        "en": "Yr",
+        "min": "Thn"
+      },
+      "x": 0.06,
+      "y": 0.72,
+      "w": 0.2,
+      "h": 0.18,
+      "ukuran": 0.11,
+      "tebal": true,
+      "warna": "redup",
+      "rata": "kiri"
+    },
+    {
+      "jenis": "teks",
+      "isi": "{tahun.biner}",
+      "x": 0.26,
+      "y": 0.7,
+      "w": 0.68,
+      "h": 0.22,
+      "ukuran": 0.17,
+      "tebal": true,
+      "warna": "teks",
+      "rata": "kanan"
+    }
+  ],
+  "sumber": {
+    "repo": "doersino/scriptable-widgets",
+    "lisensi": "MIT",
+    "hak": "(c) 2021 Noah Doersing",
+    "catatan": "Ditulis ulang sebagai blok JSON Xavior; skrip asli tidak dipakai."
+  },
+  "tujuan": "calendar"
+}

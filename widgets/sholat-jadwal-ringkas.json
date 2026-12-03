@@ -1,0 +1,114 @@
+{
+  "id": "sholat-jadwal-ringkas",
+  "versi": 1,
+  "kategori": "waktu",
+  "nama": {
+    "id": "Jadwal Sholat Ringkas",
+    "en": "Compact Prayer Times",
+    "min": "Jadwal Sholat Ringkas"
+  },
+  "ket": {
+    "id": "Sholat berikutnya dan lima waktu hari ini",
+    "en": "Next prayer and today's five times",
+    "min": "Sholat barikuik jo limo wakatu hari ko"
+  },
+  "latar": "kartu",
+  "bawaan": "2x2",
+  "blok": [
+    {
+      "jenis": "teks",
+      "isi": "{sholat.kota}",
+      "x": 0.06,
+      "y": 0.05,
+      "w": 0.6,
+      "h": 0.08,
+      "ukuran": 0.06,
+      "tebal": true,
+      "warna": "redup",
+      "rata": "kiri"
+    },
+    {
+      "jenis": "teks",
+      "isi": "{sholat.berikut}",
+      "x": 0.06,
+      "y": 0.12,
+      "w": 0.5,
+      "h": 0.13,
+      "ukuran": 0.1,
+      "tebal": true,
+      "warna": "teks",
+      "rata": "kiri"
+    },
+    {
+      "jenis": "teks",
+      "isi": "{sholat.jam}",
+      "x": 0.5,
+      "y": 0.12,
+      "w": 0.44,
+      "h": 0.13,
+      "ukuran": 0.1,
+      "tebal": true,
+      "warna": "jingga",
+      "rata": "kanan"
+    },
+    {
+      "jenis": "teks",
+      "isi": "{sholat.sisa}",
+      "x": 0.06,
+      "y": 0.25,
+      "w": 0.88,
+      "h": 0.08,
+      "ukuran": 0.06,
+      "tebal": false,
+      "warna": "redup",
+      "rata": "kiri"
+    },
+    {
+      "jenis": "daftar",
+      "x": 0.06,
+      "y": 0.38,
+      "w": 0.88,
+      "h": 0.56,
+      "ukuran": 0.065,
+      "warna": "jingga",
+      "baris": [
+        {
+          "label": "{sholat.1.nama}",
+          "nilai": "{sholat.1.jam}",
+          "garis": true
+        },
+        {
+          "label": "{sholat.2.nama}",
+          "nilai": "{sholat.2.jam}",
+          "garis": true
+        },
+        {
+          "label": "{sholat.3.nama}",
+          "nilai": "{sholat.3.jam}",
+          "garis": true
+        },
+        {
+          "label": "{sholat.4.nama}",
+          "nilai": "{sholat.4.jam}",
+          "garis": true
+        },
+        {
+          "label": "{sholat.5.nama}",
+          "nilai": "{sholat.5.jam}",
+          "garis": true
+        }
+      ]
+    }
+  ],
+  "sumber": {
+    "repo": "elliott-liu/scriptable",
+    "lisensi": "MIT",
+    "hak": "(c) 2021 Slavik Nychkalo",
+    "catatan": "Ditulis ulang sebagai blok JSON Xavior; skrip asli tidak dipakai."
+  },
+  "tujuan": "prayer",
+  "ukuranSah": [
+    "2x2",
+    "3x2"
+  ]
+}

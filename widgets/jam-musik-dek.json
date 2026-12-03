@@ -1,0 +1,78 @@
+{
+  "id": "jam-musik-dek",
+  "versi": 1,
+  "kategori": "musik",
+  "nama": {
+    "id": "Jam Musik Dek",
+    "en": "Clock Music Deck",
+    "min": "Jam Musik Dek"
+  },
+  "ket": {
+    "id": "Jam analog dengan lagu yang diputar dan kontrolnya",
+    "en": "Analog clock with now playing and controls",
+    "min": "Jam analog jo lagu nan diputa"
+  },
+  "latar": "musik",
+  "bawaan": "2x1",
+  "blok": [
+    {
+      "jenis": "jam",
+      "x": 0.04,
+      "y": 0.1,
+      "w": 0.3,
+      "h": 0.8
+    },
+    {
+      "jenis": "teks",
+      "isi": "{musik.judul}",
+      "x": 0.38,
+      "y": 0.12,
+      "w": 0.58,
+      "h": 0.2,
+      "ukuran": 0.15,
+      "tebal": true,
+      "warna": "teks",
+      "rata": "kiri"
+    },
+    {
+      "jenis": "teks",
+      "isi": "{musik.artis}",
+      "x": 0.38,
+      "y": 0.32,
+      "w": 0.58,
+      "h": 0.16,
+      "ukuran": 0.12,
+      "tebal": false,
+      "warna": "redup",
+      "rata": "kiri"
+    },
+    {
+      "jenis": "bilah",
+      "nilai": "musik",
+      "x": 0.38,
+      "y": 0.54,
+      "w": 0.56,
+      "h": 0.04,
+      "warna": "musik"
+    },
+    {
+      "jenis": "kontrol",
+      "x": 0.42,
+      "y": 0.62,
+      "w": 0.48,
+      "h": 0.28
+    }
+  ],
+  "sumber": {
+    "repo": "gyng/widgetsack",
+    "lisensi": "MIT OR Apache-2.0",
+    "hak": "gyng",
+    "catatan": "Gagasan jam + now playing; kode tidak dipakai."
+  },
+  "tujuan": "music",
+  "ukuranSah": [
+    "2x1",
+    "3x1",
+    "4x1"
+  ]
+}

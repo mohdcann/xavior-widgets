@@ -1,0 +1,79 @@
+{
+  "id": "hari-menuju",
+  "versi": 1,
+  "kategori": "waktu",
+  "nama": {
+    "id": "Hari Menuju",
+    "en": "Days Until",
+    "min": "Hari Manuju"
+  },
+  "ket": {
+    "id": "Angka besar hari menuju acara hitung mundur",
+    "en": "Big day count to your countdown event",
+    "min": "Angko gadang hari manuju acara"
+  },
+  "latar": "kartu",
+  "bawaan": "1x1",
+  "blok": [
+    {
+      "jenis": "teks",
+      "isi": "{hitung.hari}",
+      "x": 0.06,
+      "y": 0.08,
+      "w": 0.88,
+      "h": 0.42,
+      "ukuran": 0.36,
+      "tebal": true,
+      "warna": "aksen",
+      "rata": "kiri"
+    },
+    {
+      "jenis": "teks",
+      "isi": {
+        "id": "hari menuju",
+        "en": "days until",
+        "min": "hari manuju"
+      },
+      "x": 0.06,
+      "y": 0.5,
+      "w": 0.88,
+      "h": 0.14,
+      "ukuran": 0.1,
+      "tebal": false,
+      "warna": "redup",
+      "rata": "kiri"
+    },
+    {
+      "jenis": "teks",
+      "isi": "{hitung.judul}",
+      "x": 0.06,
+      "y": 0.64,
+      "w": 0.88,
+      "h": 0.16,
+      "ukuran": 0.12,
+      "tebal": true,
+      "warna": "teks",
+      "rata": "kiri"
+    },
+    {
+      "jenis": "bilah",
+      "nilai": "hitung",
+      "x": 0.06,
+      "y": 0.86,
+      "w": 0.88,
+      "h": 0.04,
+      "warna": "aksen"
+    }
+  ],
+  "sumber": {
+    "repo": "elliott-liu/scriptable",
+    "lisensi": "MIT",
+    "hak": "(c) 2021 Slavik Nychkalo",
+    "catatan": "Gabungan Days Until (elliott-liu, MIT) dan Countdown (ThisIsBenny/iOS-Widgets, MIT)."
+  },
+  "ukuranSah": [
+    "1x1",
+    "2x1",
+    "2x2"
+  ]
+}

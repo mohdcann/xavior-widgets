@@ -68,3 +68,19 @@ Ubah `tools/buat_widget.py`, lalu jalankan `python tools/buat_widget.py`. Skrip 
 ## Lisensi
 
 MIT
+
+## Widget tambahan (`index-tambahan.json`)
+
+Widget berikut butuh Xavior build 3 Des 2026 atau lebih baru (kunci data baru dan teks per bahasa `{"id","en","min"}`), jadi dimuat dari `index-tambahan.json` terpisah. Rilis lama yang hanya membaca `index.json` tidak terpengaruh.
+
+Semuanya ditulis ulang sebagai JSON dari gagasan repo berlisensi MIT; tidak ada skrip, kode, gambar, atau teks dari repo sumber yang disalin. Atribusi ada di field `sumber` tiap berkas.
+
+| Widget | Gagasan dari | Lisensi |
+|---|---|---|
+| Progres Waktu Modular, Cuaca Terasa | rushhiii/Scriptable-IOSWidgets | MIT © 2025 Tirth Patel |
+| Tanggal Biner, Musim Kecil | doersino/scriptable-widgets | MIT © 2021 Noah Doersing |
+| Jadwal Sholat Ringkas, Hari Menuju | elliott-liu/scriptable (+ ThisIsBenny/iOS-Widgets Countdown) | MIT |
+| Rapat Berikutnya | ThisIsBenny/iOS-Widgets | MIT © 2020 Benny |
+| Sembilan Blok | philer/polycore | MIT © 2022 Philipp Miller |
+| Meter Gadget | raiguard/ModernGadgets (kode sumber; aset skin CC BY-NC-SA tidak dipakai) | MIT © 2016-2018 raiguard |
+| Jam Musik Dek | gyng/widgetsack | MIT OR Apache-2.0 |

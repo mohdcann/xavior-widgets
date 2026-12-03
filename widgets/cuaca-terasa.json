@@ -1,0 +1,98 @@
+{
+  "id": "cuaca-terasa",
+  "versi": 1,
+  "kategori": "cuaca",
+  "nama": {
+    "id": "Cuaca Terasa",
+    "en": "Feels-Like Weather",
+    "min": "Cuaco Taraso"
+  },
+  "ket": {
+    "id": "Suhu nyata dan suhu terasa berdampingan",
+    "en": "Actual and feels-like temperature side by side",
+    "min": "Suhu nyato jo suhu taraso badampiangan"
+  },
+  "latar": "cuaca",
+  "bawaan": "2x1",
+  "blok": [
+    {
+      "jenis": "ikon",
+      "ikon": "cuaca",
+      "x": 0.05,
+      "y": 0.14,
+      "w": 0.22,
+      "h": 0.5
+    },
+    {
+      "jenis": "teks",
+      "isi": "{cuaca.suhu}",
+      "x": 0.3,
+      "y": 0.1,
+      "w": 0.32,
+      "h": 0.36,
+      "ukuran": 0.3,
+      "tebal": true,
+      "warna": "teks",
+      "rata": "kiri"
+    },
+    {
+      "jenis": "teks",
+      "isi": {
+        "id": "Terasa",
+        "en": "Feels like",
+        "min": "Taraso"
+      },
+      "x": 0.62,
+      "y": 0.12,
+      "w": 0.34,
+      "h": 0.16,
+      "ukuran": 0.11,
+      "tebal": true,
+      "warna": "redup",
+      "rata": "kanan"
+    },
+    {
+      "jenis": "teks",
+      "isi": "{cuaca.terasa}",
+      "x": 0.62,
+      "y": 0.27,
+      "w": 0.34,
+      "h": 0.24,
+      "ukuran": 0.2,
+      "tebal": true,
+      "warna": "jingga",
+      "rata": "kanan"
+    },
+    {
+      "jenis": "teks",
+      "isi": "{cuaca.kondisi}",
+      "x": 0.06,
+      "y": 0.62,
+      "w": 0.6,
+      "h": 0.16,
+      "ukuran": 0.12,
+      "tebal": true,
+      "warna": "teks",
+      "rata": "kiri"
+    },
+    {
+      "jenis": "teks",
+      "isi": "{cuaca.kota} · {cuaca.selisih}",
+      "x": 0.06,
+      "y": 0.78,
+      "w": 0.9,
+      "h": 0.14,
+      "ukuran": 0.1,
+      "tebal": false,
+      "warna": "redup",
+      "rata": "kiri"
+    }
+  ],
+  "sumber": {
+    "repo": "rushhiii/Scriptable-IOSWidgets",
+    "lisensi": "MIT",
+    "hak": "(c) 2025 Tirth Patel",
+    "catatan": "Ditulis ulang sebagai blok JSON Xavior; skrip asli tidak dipakai."
+  },
+  "tujuan": "weather"
+}

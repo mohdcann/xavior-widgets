@@ -1,0 +1,178 @@
+{
+  "id": "progres-waktu-modular",
+  "versi": 1,
+  "kategori": "waktu",
+  "nama": {
+    "id": "Progres Waktu Modular",
+    "en": "Modular Time Progress",
+    "min": "Progres Wakatu Modular"
+  },
+  "ket": {
+    "id": "Hari, minggu, bulan, dan tahun dalam empat bilah",
+    "en": "Day, week, month and year as four bars",
+    "min": "Hari, minggu, bulan, jo taun dalam ampek bilah"
+  },
+  "latar": "kartu",
+  "bawaan": "2x1",
+  "blok": [
+    {
+      "jenis": "teks",
+      "isi": {
+        "id": "Hari",
+        "en": "Day",
+        "min": "Hari"
+      },
+      "x": 0.06,
+      "y": 0.12,
+      "w": 0.22,
+      "h": 0.16,
+      "ukuran": 0.12,
+      "tebal": true,
+      "warna": "redup",
+      "rata": "kiri"
+    },
+    {
+      "jenis": "bilah",
+      "nilai": "hari",
+      "x": 0.29,
+      "y": 0.18,
+      "w": 0.5,
+      "h": 0.05,
+      "warna": "cyan"
+    },
+    {
+      "jenis": "teks",
+      "isi": "{hari.persen}",
+      "x": 0.8,
+      "y": 0.12,
+      "w": 0.15,
+      "h": 0.16,
+      "ukuran": 0.12,
+      "tebal": true,
+      "warna": "teks",
+      "rata": "kanan"
+    },
+    {
+      "jenis": "teks",
+      "isi": {
+        "id": "Minggu",
+        "en": "Week",
+        "min": "Minggu"
+      },
+      "x": 0.06,
+      "y": 0.32,
+      "w": 0.22,
+      "h": 0.16,
+      "ukuran": 0.12,
+      "tebal": true,
+      "warna": "redup",
+      "rata": "kiri"
+    },
+    {
+      "jenis": "bilah",
+      "nilai": "minggu",
+      "x": 0.29,
+      "y": 0.38,
+      "w": 0.5,
+      "h": 0.05,
+      "warna": "hijau"
+    },
+    {
+      "jenis": "teks",
+      "isi": "{minggu.persen}",
+      "x": 0.8,
+      "y": 0.32,
+      "w": 0.15,
+      "h": 0.16,
+      "ukuran": 0.12,
+      "tebal": true,
+      "warna": "teks",
+      "rata": "kanan"
+    },
+    {
+      "jenis": "teks",
+      "isi": {
+        "id": "Bulan",
+        "en": "Month",
+        "min": "Bulan"
+      },
+      "x": 0.06,
+      "y": 0.52,
+      "w": 0.22,
+      "h": 0.16,
+      "ukuran": 0.12,
+      "tebal": true,
+      "warna": "redup",
+      "rata": "kiri"
+    },
+    {
+      "jenis": "bilah",
+      "nilai": "bulan",
+      "x": 0.29,
+      "y": 0.5800000000000001,
+      "w": 0.5,
+      "h": 0.05,
+      "warna": "jingga"
+    },
+    {
+      "jenis": "teks",
+      "isi": "{bulan.persen}",
+      "x": 0.8,
+      "y": 0.52,
+      "w": 0.15,
+      "h": 0.16,
+      "ukuran": 0.12,
+      "tebal": true,
+      "warna": "teks",
+      "rata": "kanan"
+    },
+    {
+      "jenis": "teks",
+      "isi": {
+        "id": "Tahun",
+        "en": "Year",
+        "min": "Taun"
+      },
+      "x": 0.06,
+      "y": 0.7200000000000001,
+      "w": 0.22,
+      "h": 0.16,
+      "ukuran": 0.12,
+      "tebal": true,
+      "warna": "redup",
+      "rata": "kiri"
+    },
+    {
+      "jenis": "bilah",
+      "nilai": "tahun",
+      "x": 0.29,
+      "y": 0.78,
+      "w": 0.5,
+      "h": 0.05,
+      "warna": "aksen"
+    },
+    {
+      "jenis": "teks",
+      "isi": "{tahun.persen}",
+      "x": 0.8,
+      "y": 0.7200000000000001,
+      "w": 0.15,
+      "h": 0.16,
+      "ukuran": 0.12,
+      "tebal": true,
+      "warna": "teks",
+      "rata": "kanan"
+    }
+  ],
+  "sumber": {
+    "repo": "rushhiii/Scriptable-IOSWidgets",
+    "lisensi": "MIT",
+    "hak": "(c) 2025 Tirth Patel",
+    "catatan": "Ditulis ulang sebagai blok JSON Xavior; skrip asli tidak dipakai."
+  },
+  "ukuranSah": [
+    "2x1",
+    "3x1",
+    "2x2"
+  ]
+}

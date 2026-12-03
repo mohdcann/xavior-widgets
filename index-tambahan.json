@@ -1,0 +1,1173 @@
+{
+  "versi": 1,
+  "widget": [
+    {
+      "id": "progres-waktu-modular",
+      "versi": 1,
+      "kategori": "waktu",
+      "nama": {
+        "id": "Progres Waktu Modular",
+        "en": "Modular Time Progress",
+        "min": "Progres Wakatu Modular"
+      },
+      "ket": {
+        "id": "Hari, minggu, bulan, dan tahun dalam empat bilah",
+        "en": "Day, week, month and year as four bars",
+        "min": "Hari, minggu, bulan, jo taun dalam ampek bilah"
+      },
+      "latar": "kartu",
+      "bawaan": "2x1",
+      "blok": [
+        {
+          "jenis": "teks",
+          "isi": {
+            "id": "Hari",
+            "en": "Day",
+            "min": "Hari"
+          },
+          "x": 0.06,
+          "y": 0.12,
+          "w": 0.22,
+          "h": 0.16,
+          "ukuran": 0.12,
+          "tebal": true,
+          "warna": "redup",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "bilah",
+          "nilai": "hari",
+          "x": 0.29,
+          "y": 0.18,
+          "w": 0.5,
+          "h": 0.05,
+          "warna": "cyan"
+        },
+        {
+          "jenis": "teks",
+          "isi": "{hari.persen}",
+          "x": 0.8,
+          "y": 0.12,
+          "w": 0.15,
+          "h": 0.16,
+          "ukuran": 0.12,
+          "tebal": true,
+          "warna": "teks",
+          "rata": "kanan"
+        },
+        {
+          "jenis": "teks",
+          "isi": {
+            "id": "Minggu",
+            "en": "Week",
+            "min": "Minggu"
+          },
+          "x": 0.06,
+          "y": 0.32,
+          "w": 0.22,
+          "h": 0.16,
+          "ukuran": 0.12,
+          "tebal": true,
+          "warna": "redup",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "bilah",
+          "nilai": "minggu",
+          "x": 0.29,
+          "y": 0.38,
+          "w": 0.5,
+          "h": 0.05,
+          "warna": "hijau"
+        },
+        {
+          "jenis": "teks",
+          "isi": "{minggu.persen}",
+          "x": 0.8,
+          "y": 0.32,
+          "w": 0.15,
+          "h": 0.16,
+          "ukuran": 0.12,
+          "tebal": true,
+          "warna": "teks",
+          "rata": "kanan"
+        },
+        {
+          "jenis": "teks",
+          "isi": {
+            "id": "Bulan",
+            "en": "Month",
+            "min": "Bulan"
+          },
+          "x": 0.06,
+          "y": 0.52,
+          "w": 0.22,
+          "h": 0.16,
+          "ukuran": 0.12,
+          "tebal": true,
+          "warna": "redup",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "bilah",
+          "nilai": "bulan",
+          "x": 0.29,
+          "y": 0.5800000000000001,
+          "w": 0.5,
+          "h": 0.05,
+          "warna": "jingga"
+        },
+        {
+          "jenis": "teks",
+          "isi": "{bulan.persen}",
+          "x": 0.8,
+          "y": 0.52,
+          "w": 0.15,
+          "h": 0.16,
+          "ukuran": 0.12,
+          "tebal": true,
+          "warna": "teks",
+          "rata": "kanan"
+        },
+        {
+          "jenis": "teks",
+          "isi": {
+            "id": "Tahun",
+            "en": "Year",
+            "min": "Taun"
+          },
+          "x": 0.06,
+          "y": 0.7200000000000001,
+          "w": 0.22,
+          "h": 0.16,
+          "ukuran": 0.12,
+          "tebal": true,
+          "warna": "redup",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "bilah",
+          "nilai": "tahun",
+          "x": 0.29,
+          "y": 0.78,
+          "w": 0.5,
+          "h": 0.05,
+          "warna": "aksen"
+        },
+        {
+          "jenis": "teks",
+          "isi": "{tahun.persen}",
+          "x": 0.8,
+          "y": 0.7200000000000001,
+          "w": 0.15,
+          "h": 0.16,
+          "ukuran": 0.12,
+          "tebal": true,
+          "warna": "teks",
+          "rata": "kanan"
+        }
+      ],
+      "sumber": {
+        "repo": "rushhiii/Scriptable-IOSWidgets",
+        "lisensi": "MIT",
+        "hak": "(c) 2025 Tirth Patel",
+        "catatan": "Ditulis ulang sebagai blok JSON Xavior; skrip asli tidak dipakai."
+      },
+      "ukuranSah": [
+        "2x1",
+        "3x1",
+        "2x2"
+      ]
+    },
+    {
+      "id": "cuaca-terasa",
+      "versi": 1,
+      "kategori": "cuaca",
+      "nama": {
+        "id": "Cuaca Terasa",
+        "en": "Feels-Like Weather",
+        "min": "Cuaco Taraso"
+      },
+      "ket": {
+        "id": "Suhu nyata dan suhu terasa berdampingan",
+        "en": "Actual and feels-like temperature side by side",
+        "min": "Suhu nyato jo suhu taraso badampiangan"
+      },
+      "latar": "cuaca",
+      "bawaan": "2x1",
+      "blok": [
+        {
+          "jenis": "ikon",
+          "ikon": "cuaca",
+          "x": 0.05,
+          "y": 0.14,
+          "w": 0.22,
+          "h": 0.5
+        },
+        {
+          "jenis": "teks",
+          "isi": "{cuaca.suhu}",
+          "x": 0.3,
+          "y": 0.1,
+          "w": 0.32,
+          "h": 0.36,
+          "ukuran": 0.3,
+          "tebal": true,
+          "warna": "teks",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "teks",
+          "isi": {
+            "id": "Terasa",
+            "en": "Feels like",
+            "min": "Taraso"
+          },
+          "x": 0.62,
+          "y": 0.12,
+          "w": 0.34,
+          "h": 0.16,
+          "ukuran": 0.11,
+          "tebal": true,
+          "warna": "redup",
+          "rata": "kanan"
+        },
+        {
+          "jenis": "teks",
+          "isi": "{cuaca.terasa}",
+          "x": 0.62,
+          "y": 0.27,
+          "w": 0.34,
+          "h": 0.24,
+          "ukuran": 0.2,
+          "tebal": true,
+          "warna": "jingga",
+          "rata": "kanan"
+        },
+        {
+          "jenis": "teks",
+          "isi": "{cuaca.kondisi}",
+          "x": 0.06,
+          "y": 0.62,
+          "w": 0.6,
+          "h": 0.16,
+          "ukuran": 0.12,
+          "tebal": true,
+          "warna": "teks",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "teks",
+          "isi": "{cuaca.kota} · {cuaca.selisih}",
+          "x": 0.06,
+          "y": 0.78,
+          "w": 0.9,
+          "h": 0.14,
+          "ukuran": 0.1,
+          "tebal": false,
+          "warna": "redup",
+          "rata": "kiri"
+        }
+      ],
+      "sumber": {
+        "repo": "rushhiii/Scriptable-IOSWidgets",
+        "lisensi": "MIT",
+        "hak": "(c) 2025 Tirth Patel",
+        "catatan": "Ditulis ulang sebagai blok JSON Xavior; skrip asli tidak dipakai."
+      },
+      "tujuan": "weather"
+    },
+    {
+      "id": "tanggal-biner",
+      "versi": 1,
+      "kategori": "kalender",
+      "nama": {
+        "id": "Tanggal Biner",
+        "en": "Binary Date",
+        "min": "Tangga Biner"
+      },
+      "ket": {
+        "id": "Tanggal, bulan, dan tahun dalam bilangan biner",
+        "en": "Day, month and year in binary",
+        "min": "Tangga, bulan, jo taun dalam angko biner"
+      },
+      "latar": "kartu",
+      "bawaan": "2x1",
+      "blok": [
+        {
+          "jenis": "teks",
+          "isi": {
+            "id": "TANGGAL BINER",
+            "en": "BINARY DATE",
+            "min": "TANGGA BINER"
+          },
+          "x": 0.06,
+          "y": 0.08,
+          "w": 0.6,
+          "h": 0.14,
+          "ukuran": 0.1,
+          "tebal": true,
+          "warna": "cyan",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "teks",
+          "isi": "{tanggal.tgl} {tanggal.bulan}",
+          "x": 0.5,
+          "y": 0.08,
+          "w": 0.44,
+          "h": 0.14,
+          "ukuran": 0.1,
+          "tebal": false,
+          "warna": "redup",
+          "rata": "kanan"
+        },
+        {
+          "jenis": "teks",
+          "isi": {
+            "id": "Tgl",
+            "en": "Day",
+            "min": "Tgl"
+          },
+          "x": 0.06,
+          "y": 0.28,
+          "w": 0.2,
+          "h": 0.18,
+          "ukuran": 0.11,
+          "tebal": true,
+          "warna": "redup",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "teks",
+          "isi": "{tanggal.biner}",
+          "x": 0.26,
+          "y": 0.26,
+          "w": 0.68,
+          "h": 0.22,
+          "ukuran": 0.17,
+          "tebal": true,
+          "warna": "teks",
+          "rata": "kanan"
+        },
+        {
+          "jenis": "teks",
+          "isi": {
+            "id": "Bln",
+            "en": "Mon",
+            "min": "Bln"
+          },
+          "x": 0.06,
+          "y": 0.5,
+          "w": 0.2,
+          "h": 0.18,
+          "ukuran": 0.11,
+          "tebal": true,
+          "warna": "redup",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "teks",
+          "isi": "{bulan.biner}",
+          "x": 0.26,
+          "y": 0.48,
+          "w": 0.68,
+          "h": 0.22,
+          "ukuran": 0.17,
+          "tebal": true,
+          "warna": "teks",
+          "rata": "kanan"
+        },
+        {
+          "jenis": "teks",
+          "isi": {
+            "id": "Thn",
+            "en": "Yr",
+            "min": "Thn"
+          },
+          "x": 0.06,
+          "y": 0.72,
+          "w": 0.2,
+          "h": 0.18,
+          "ukuran": 0.11,
+          "tebal": true,
+          "warna": "redup",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "teks",
+          "isi": "{tahun.biner}",
+          "x": 0.26,
+          "y": 0.7,
+          "w": 0.68,
+          "h": 0.22,
+          "ukuran": 0.17,
+          "tebal": true,
+          "warna": "teks",
+          "rata": "kanan"
+        }
+      ],
+      "sumber": {
+        "repo": "doersino/scriptable-widgets",
+        "lisensi": "MIT",
+        "hak": "(c) 2021 Noah Doersing",
+        "catatan": "Ditulis ulang sebagai blok JSON Xavior; skrip asli tidak dipakai."
+      },
+      "tujuan": "calendar"
+    },
+    {
+      "id": "musim-kecil",
+      "versi": 1,
+      "kategori": "kalender",
+      "nama": {
+        "id": "Musim Kecil",
+        "en": "Small Seasons",
+        "min": "Musim Ketek"
+      },
+      "ket": {
+        "id": "24 musim kecil (sekki) Asia Timur, sekitar 15 hari per musim",
+        "en": "The 24 East Asian small seasons (sekki), about 15 days each",
+        "min": "24 musim ketek (sekki) Asia Timur, kiro-kiro 15 hari surang"
+      },
+      "latar": "kartu",
+      "bawaan": "2x1",
+      "blok": [
+        {
+          "jenis": "teks",
+          "isi": "{musim.romaji}",
+          "x": 0.06,
+          "y": 0.1,
+          "w": 0.6,
+          "h": 0.15,
+          "ukuran": 0.11,
+          "tebal": true,
+          "warna": "hijau",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "teks",
+          "isi": "{musim.ke}",
+          "x": 0.6,
+          "y": 0.1,
+          "w": 0.34,
+          "h": 0.15,
+          "ukuran": 0.11,
+          "tebal": false,
+          "warna": "redup",
+          "rata": "kanan"
+        },
+        {
+          "jenis": "teks",
+          "isi": "{musim.nama}",
+          "x": 0.06,
+          "y": 0.28,
+          "w": 0.88,
+          "h": 0.28,
+          "ukuran": 0.22,
+          "tebal": true,
+          "warna": "teks",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "teks",
+          "isi": {
+            "id": "{musim.sisa} hari menuju musim berikut",
+            "en": "{musim.sisa} days to the next season",
+            "min": "{musim.sisa} hari ka musim barikuik"
+          },
+          "x": 0.06,
+          "y": 0.6,
+          "w": 0.88,
+          "h": 0.15,
+          "ukuran": 0.1,
+          "tebal": false,
+          "warna": "redup",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "bilah",
+          "nilai": "musim",
+          "x": 0.06,
+          "y": 0.82,
+          "w": 0.88,
+          "h": 0.05,
+          "warna": "hijau"
+        }
+      ],
+      "sumber": {
+        "repo": "doersino/scriptable-widgets",
+        "lisensi": "MIT",
+        "hak": "(c) 2021 Noah Doersing",
+        "catatan": "Ditulis ulang sebagai blok JSON Xavior; skrip asli tidak dipakai."
+      },
+      "ukuranSah": [
+        "2x1",
+        "3x1",
+        "4x1",
+        "2x2"
+      ]
+    },
+    {
+      "id": "sholat-jadwal-ringkas",
+      "versi": 1,
+      "kategori": "waktu",
+      "nama": {
+        "id": "Jadwal Sholat Ringkas",
+        "en": "Compact Prayer Times",
+        "min": "Jadwal Sholat Ringkas"
+      },
+      "ket": {
+        "id": "Sholat berikutnya dan lima waktu hari ini",
+        "en": "Next prayer and today's five times",
+        "min": "Sholat barikuik jo limo wakatu hari ko"
+      },
+      "latar": "kartu",
+      "bawaan": "2x2",
+      "blok": [
+        {
+          "jenis": "teks",
+          "isi": "{sholat.kota}",
+          "x": 0.06,
+          "y": 0.05,
+          "w": 0.6,
+          "h": 0.08,
+          "ukuran": 0.06,
+          "tebal": true,
+          "warna": "redup",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "teks",
+          "isi": "{sholat.berikut}",
+          "x": 0.06,
+          "y": 0.12,
+          "w": 0.5,
+          "h": 0.13,
+          "ukuran": 0.1,
+          "tebal": true,
+          "warna": "teks",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "teks",
+          "isi": "{sholat.jam}",
+          "x": 0.5,
+          "y": 0.12,
+          "w": 0.44,
+          "h": 0.13,
+          "ukuran": 0.1,
+          "tebal": true,
+          "warna": "jingga",
+          "rata": "kanan"
+        },
+        {
+          "jenis": "teks",
+          "isi": "{sholat.sisa}",
+          "x": 0.06,
+          "y": 0.25,
+          "w": 0.88,
+          "h": 0.08,
+          "ukuran": 0.06,
+          "tebal": false,
+          "warna": "redup",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "daftar",
+          "x": 0.06,
+          "y": 0.38,
+          "w": 0.88,
+          "h": 0.56,
+          "ukuran": 0.065,
+          "warna": "jingga",
+          "baris": [
+            {
+              "label": "{sholat.1.nama}",
+              "nilai": "{sholat.1.jam}",
+              "garis": true
+            },
+            {
+              "label": "{sholat.2.nama}",
+              "nilai": "{sholat.2.jam}",
+              "garis": true
+            },
+            {
+              "label": "{sholat.3.nama}",
+              "nilai": "{sholat.3.jam}",
+              "garis": true
+            },
+            {
+              "label": "{sholat.4.nama}",
+              "nilai": "{sholat.4.jam}",
+              "garis": true
+            },
+            {
+              "label": "{sholat.5.nama}",
+              "nilai": "{sholat.5.jam}",
+              "garis": true
+            }
+          ]
+        }
+      ],
+      "sumber": {
+        "repo": "elliott-liu/scriptable",
+        "lisensi": "MIT",
+        "hak": "(c) 2021 Slavik Nychkalo",
+        "catatan": "Ditulis ulang sebagai blok JSON Xavior; skrip asli tidak dipakai."
+      },
+      "tujuan": "prayer",
+      "ukuranSah": [
+        "2x2",
+        "3x2"
+      ]
+    },
+    {
+      "id": "hari-menuju",
+      "versi": 1,
+      "kategori": "waktu",
+      "nama": {
+        "id": "Hari Menuju",
+        "en": "Days Until",
+        "min": "Hari Manuju"
+      },
+      "ket": {
+        "id": "Angka besar hari menuju acara hitung mundur",
+        "en": "Big day count to your countdown event",
+        "min": "Angko gadang hari manuju acara"
+      },
+      "latar": "kartu",
+      "bawaan": "1x1",
+      "blok": [
+        {
+          "jenis": "teks",
+          "isi": "{hitung.hari}",
+          "x": 0.06,
+          "y": 0.08,
+          "w": 0.88,
+          "h": 0.42,
+          "ukuran": 0.36,
+          "tebal": true,
+          "warna": "aksen",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "teks",
+          "isi": {
+            "id": "hari menuju",
+            "en": "days until",
+            "min": "hari manuju"
+          },
+          "x": 0.06,
+          "y": 0.5,
+          "w": 0.88,
+          "h": 0.14,
+          "ukuran": 0.1,
+          "tebal": false,
+          "warna": "redup",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "teks",
+          "isi": "{hitung.judul}",
+          "x": 0.06,
+          "y": 0.64,
+          "w": 0.88,
+          "h": 0.16,
+          "ukuran": 0.12,
+          "tebal": true,
+          "warna": "teks",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "bilah",
+          "nilai": "hitung",
+          "x": 0.06,
+          "y": 0.86,
+          "w": 0.88,
+          "h": 0.04,
+          "warna": "aksen"
+        }
+      ],
+      "sumber": {
+        "repo": "elliott-liu/scriptable",
+        "lisensi": "MIT",
+        "hak": "(c) 2021 Slavik Nychkalo",
+        "catatan": "Gabungan Days Until (elliott-liu, MIT) dan Countdown (ThisIsBenny/iOS-Widgets, MIT)."
+      },
+      "ukuranSah": [
+        "1x1",
+        "2x1",
+        "2x2"
+      ]
+    },
+    {
+      "id": "rapat-berikutnya",
+      "versi": 1,
+      "kategori": "kalender",
+      "nama": {
+        "id": "Rapat Berikutnya",
+        "en": "Next Meeting",
+        "min": "Rapek Barikuik"
+      },
+      "ket": {
+        "id": "Acara berikutnya hari ini dan sisa waktunya",
+        "en": "Today's next event and time left",
+        "min": "Acara barikuik hari ko jo sisa wakatunyo"
+      },
+      "latar": "kartu",
+      "bawaan": "2x1",
+      "blok": [
+        {
+          "jenis": "teks",
+          "isi": {
+            "id": "RAPAT BERIKUTNYA",
+            "en": "NEXT MEETING",
+            "min": "RAPEK BARIKUIK"
+          },
+          "x": 0.06,
+          "y": 0.1,
+          "w": 0.6,
+          "h": 0.14,
+          "ukuran": 0.1,
+          "tebal": true,
+          "warna": "merah",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "teks",
+          "isi": "{agenda.berikut.jam}",
+          "x": 0.6,
+          "y": 0.1,
+          "w": 0.34,
+          "h": 0.14,
+          "ukuran": 0.1,
+          "tebal": true,
+          "warna": "redup",
+          "rata": "kanan"
+        },
+        {
+          "jenis": "kotak",
+          "x": 0.06,
+          "y": 0.34,
+          "w": 0.012,
+          "h": 0.42,
+          "warna": "merah",
+          "alfa": 1,
+          "radius": 0.5
+        },
+        {
+          "jenis": "teks",
+          "isi": "{agenda.berikut.judul}",
+          "x": 0.1,
+          "y": 0.33,
+          "w": 0.84,
+          "h": 0.22,
+          "ukuran": 0.13,
+          "tebal": true,
+          "warna": "teks",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "teks",
+          "isi": "{agenda.berikut.sisa}",
+          "x": 0.1,
+          "y": 0.58,
+          "w": 0.84,
+          "h": 0.16,
+          "ukuran": 0.11,
+          "tebal": false,
+          "warna": "jingga",
+          "rata": "kiri"
+        }
+      ],
+      "sumber": {
+        "repo": "ThisIsBenny/iOS-Widgets",
+        "lisensi": "MIT",
+        "hak": "(c) 2020 Benny",
+        "catatan": "Ditulis ulang tanpa fitur dial/URL otomatis."
+      },
+      "tujuan": "calendar"
+    },
+    {
+      "id": "sembilan-blok",
+      "versi": 1,
+      "kategori": "sistem",
+      "nama": {
+        "id": "Sembilan Blok",
+        "en": "Nine Blocks",
+        "min": "Sambilan Blok"
+      },
+      "ket": {
+        "id": "CPU, RAM, disk, grafik, dan jaringan dalam satu kartu",
+        "en": "CPU, RAM, disk, graph and network in one card",
+        "min": "CPU, RAM, disk, grafik, jo jariangan dalam ciek kartu"
+      },
+      "latar": "kartu",
+      "bawaan": "2x2",
+      "blok": [
+        {
+          "jenis": "cincin",
+          "nilai": "cpu",
+          "teks": "{cpu.persen}",
+          "x": 0.06,
+          "y": 0.05,
+          "w": 0.28,
+          "h": 0.28,
+          "ukuran": 0.055,
+          "tebal": 0.1,
+          "warna": "cyan"
+        },
+        {
+          "jenis": "teks",
+          "isi": "CPU",
+          "x": 0.06,
+          "y": 0.33,
+          "w": 0.28,
+          "h": 0.07,
+          "ukuran": 0.05,
+          "tebal": true,
+          "warna": "redup",
+          "rata": "tengah"
+        },
+        {
+          "jenis": "cincin",
+          "nilai": "ram",
+          "teks": "{ram.persen}",
+          "x": 0.36,
+          "y": 0.05,
+          "w": 0.28,
+          "h": 0.28,
+          "ukuran": 0.055,
+          "tebal": 0.1,
+          "warna": "hijau"
+        },
+        {
+          "jenis": "teks",
+          "isi": "RAM",
+          "x": 0.36,
+          "y": 0.33,
+          "w": 0.28,
+          "h": 0.07,
+          "ukuran": 0.05,
+          "tebal": true,
+          "warna": "redup",
+          "rata": "tengah"
+        },
+        {
+          "jenis": "cincin",
+          "nilai": "disk",
+          "teks": "{disk.persen}",
+          "x": 0.6599999999999999,
+          "y": 0.05,
+          "w": 0.28,
+          "h": 0.28,
+          "ukuran": 0.055,
+          "tebal": 0.1,
+          "warna": "jingga"
+        },
+        {
+          "jenis": "teks",
+          "isi": "Disk",
+          "x": 0.6599999999999999,
+          "y": 0.33,
+          "w": 0.28,
+          "h": 0.07,
+          "ukuran": 0.05,
+          "tebal": true,
+          "warna": "redup",
+          "rata": "tengah"
+        },
+        {
+          "jenis": "grafik",
+          "seri": "cpu",
+          "x": 0.06,
+          "y": 0.44,
+          "w": 0.88,
+          "h": 0.22,
+          "warna": "cyan"
+        },
+        {
+          "jenis": "teks",
+          "isi": "↓ {net.turun}",
+          "x": 0.06,
+          "y": 0.72,
+          "w": 0.44,
+          "h": 0.09,
+          "ukuran": 0.06,
+          "tebal": true,
+          "warna": "teks",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "teks",
+          "isi": "↑ {net.naik}",
+          "x": 0.5,
+          "y": 0.72,
+          "w": 0.44,
+          "h": 0.09,
+          "ukuran": 0.06,
+          "tebal": true,
+          "warna": "teks",
+          "rata": "kanan"
+        },
+        {
+          "jenis": "teks",
+          "isi": "RAM {ram.terpakai} / {ram.total}",
+          "x": 0.06,
+          "y": 0.84,
+          "w": 0.88,
+          "h": 0.08,
+          "ukuran": 0.055,
+          "tebal": false,
+          "warna": "redup",
+          "rata": "kiri"
+        }
+      ],
+      "sumber": {
+        "repo": "philer/polycore",
+        "lisensi": "MIT",
+        "hak": "(c) 2022 Philipp Miller",
+        "catatan": "Tata letak 9 blok ditulis ulang; kode Lua tidak dipakai."
+      },
+      "ukuranSah": [
+        "2x2",
+        "3x2"
+      ]
+    },
+    {
+      "id": "meter-gadget",
+      "versi": 1,
+      "kategori": "sistem",
+      "nama": {
+        "id": "Meter Gadget",
+        "en": "Gadget Meters",
+        "min": "Meter Gadget"
+      },
+      "ket": {
+        "id": "Meter CPU, RAM, disk, dan jaringan bertumpuk",
+        "en": "Stacked CPU, RAM, disk and network meters",
+        "min": "Meter CPU, RAM, disk, jo jariangan batumpuak"
+      },
+      "latar": "kartu",
+      "bawaan": "2x2",
+      "blok": [
+        {
+          "jenis": "teks",
+          "isi": "CPU",
+          "x": 0.06,
+          "y": 0.08,
+          "w": 0.5,
+          "h": 0.1,
+          "ukuran": 0.075,
+          "tebal": true,
+          "warna": "teks",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "teks",
+          "isi": "{cpu.persen}",
+          "x": 0.5,
+          "y": 0.08,
+          "w": 0.44,
+          "h": 0.1,
+          "ukuran": 0.075,
+          "tebal": true,
+          "warna": "redup",
+          "rata": "kanan"
+        },
+        {
+          "jenis": "bilah",
+          "nilai": "cpu",
+          "x": 0.06,
+          "y": 0.2,
+          "w": 0.88,
+          "h": 0.035,
+          "warna": "cyan"
+        },
+        {
+          "jenis": "teks",
+          "isi": "RAM",
+          "x": 0.06,
+          "y": 0.32,
+          "w": 0.5,
+          "h": 0.1,
+          "ukuran": 0.075,
+          "tebal": true,
+          "warna": "teks",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "teks",
+          "isi": "{ram.persen}",
+          "x": 0.5,
+          "y": 0.32,
+          "w": 0.44,
+          "h": 0.1,
+          "ukuran": 0.075,
+          "tebal": true,
+          "warna": "redup",
+          "rata": "kanan"
+        },
+        {
+          "jenis": "bilah",
+          "nilai": "ram",
+          "x": 0.06,
+          "y": 0.44,
+          "w": 0.88,
+          "h": 0.035,
+          "warna": "hijau"
+        },
+        {
+          "jenis": "teks",
+          "isi": "Disk",
+          "x": 0.06,
+          "y": 0.5599999999999999,
+          "w": 0.5,
+          "h": 0.1,
+          "ukuran": 0.075,
+          "tebal": true,
+          "warna": "teks",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "teks",
+          "isi": "{disk.persen}",
+          "x": 0.5,
+          "y": 0.5599999999999999,
+          "w": 0.44,
+          "h": 0.1,
+          "ukuran": 0.075,
+          "tebal": true,
+          "warna": "redup",
+          "rata": "kanan"
+        },
+        {
+          "jenis": "bilah",
+          "nilai": "disk",
+          "x": 0.06,
+          "y": 0.6799999999999999,
+          "w": 0.88,
+          "h": 0.035,
+          "warna": "jingga"
+        },
+        {
+          "jenis": "teks",
+          "isi": {
+            "id": "Jaringan",
+            "en": "Network",
+            "min": "Jariangan"
+          },
+          "x": 0.06,
+          "y": 0.8,
+          "w": 0.4,
+          "h": 0.1,
+          "ukuran": 0.07,
+          "tebal": true,
+          "warna": "teks",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "teks",
+          "isi": "↓ {net.turun}  ↑ {net.naik}",
+          "x": 0.4,
+          "y": 0.8,
+          "w": 0.54,
+          "h": 0.1,
+          "ukuran": 0.065,
+          "tebal": false,
+          "warna": "redup",
+          "rata": "kanan"
+        }
+      ],
+      "sumber": {
+        "repo": "raiguard/ModernGadgets",
+        "lisensi": "MIT (kode sumber; aset rilis skin CC BY-NC-SA tidak dipakai)",
+        "hak": "(c) 2016-2018 raiguard",
+        "catatan": "Hanya gagasan tata letak meter."
+      },
+      "ukuranSah": [
+        "2x2",
+        "3x2",
+        "2x1"
+      ]
+    },
+    {
+      "id": "jam-musik-dek",
+      "versi": 1,
+      "kategori": "musik",
+      "nama": {
+        "id": "Jam Musik Dek",
+        "en": "Clock Music Deck",
+        "min": "Jam Musik Dek"
+      },
+      "ket": {
+        "id": "Jam analog dengan lagu yang diputar dan kontrolnya",
+        "en": "Analog clock with now playing and controls",
+        "min": "Jam analog jo lagu nan diputa"
+      },
+      "latar": "musik",
+      "bawaan": "2x1",
+      "blok": [
+        {
+          "jenis": "jam",
+          "x": 0.04,
+          "y": 0.1,
+          "w": 0.3,
+          "h": 0.8
+        },
+        {
+          "jenis": "teks",
+          "isi": "{musik.judul}",
+          "x": 0.38,
+          "y": 0.12,
+          "w": 0.58,
+          "h": 0.2,
+          "ukuran": 0.15,
+          "tebal": true,
+          "warna": "teks",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "teks",
+          "isi": "{musik.artis}",
+          "x": 0.38,
+          "y": 0.32,
+          "w": 0.58,
+          "h": 0.16,
+          "ukuran": 0.12,
+          "tebal": false,
+          "warna": "redup",
+          "rata": "kiri"
+        },
+        {
+          "jenis": "bilah",
+          "nilai": "musik",
+          "x": 0.38,
+          "y": 0.54,
+          "w": 0.56,
+          "h": 0.04,
+          "warna": "musik"
+        },
+        {
+          "jenis": "kontrol",
+          "x": 0.42,
+          "y": 0.62,
+          "w": 0.48,
+          "h": 0.28
+        }
+      ],
+      "sumber": {
+        "repo": "gyng/widgetsack",
+        "lisensi": "MIT OR Apache-2.0",
+        "hak": "gyng",
+        "catatan": "Gagasan jam + now playing; kode tidak dipakai."
+      },
+      "tujuan": "music",
+      "ukuranSah": [
+        "2x1",
+        "3x1",
+        "4x1"
+      ]
+    }
+  ]
+}

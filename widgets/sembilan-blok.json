@@ -1,0 +1,146 @@
+{
+  "id": "sembilan-blok",
+  "versi": 1,
+  "kategori": "sistem",
+  "nama": {
+    "id": "Sembilan Blok",
+    "en": "Nine Blocks",
+    "min": "Sambilan Blok"
+  },
+  "ket": {
+    "id": "CPU, RAM, disk, grafik, dan jaringan dalam satu kartu",
+    "en": "CPU, RAM, disk, graph and network in one card",
+    "min": "CPU, RAM, disk, grafik, jo jariangan dalam ciek kartu"
+  },
+  "latar": "kartu",
+  "bawaan": "2x2",
+  "blok": [
+    {
+      "jenis": "cincin",
+      "nilai": "cpu",
+      "teks": "{cpu.persen}",
+      "x": 0.06,
+      "y": 0.05,
+      "w": 0.28,
+      "h": 0.28,
+      "ukuran": 0.055,
+      "tebal": 0.1,
+      "warna": "cyan"
+    },
+    {
+      "jenis": "teks",
+      "isi": "CPU",
+      "x": 0.06,
+      "y": 0.33,
+      "w": 0.28,
+      "h": 0.07,
+      "ukuran": 0.05,
+      "tebal": true,
+      "warna": "redup",
+      "rata": "tengah"
+    },
+    {
+      "jenis": "cincin",
+      "nilai": "ram",
+      "teks": "{ram.persen}",
+      "x": 0.36,
+      "y": 0.05,
+      "w": 0.28,
+      "h": 0.28,
+      "ukuran": 0.055,
+      "tebal": 0.1,
+      "warna": "hijau"
+    },
+    {
+      "jenis": "teks",
+      "isi": "RAM",
+      "x": 0.36,
+      "y": 0.33,
+      "w": 0.28,
+      "h": 0.07,
+      "ukuran": 0.05,
+      "tebal": true,
+      "warna": "redup",
+      "rata": "tengah"
+    },
+    {
+      "jenis": "cincin",
+      "nilai": "disk",
+      "teks": "{disk.persen}",
+      "x": 0.6599999999999999,
+      "y": 0.05,
+      "w": 0.28,
+      "h": 0.28,
+      "ukuran": 0.055,
+      "tebal": 0.1,
+      "warna": "jingga"
+    },
+    {
+      "jenis": "teks",
+      "isi": "Disk",
+      "x": 0.6599999999999999,
+      "y": 0.33,
+      "w": 0.28,
+      "h": 0.07,
+      "ukuran": 0.05,
+      "tebal": true,
+      "warna": "redup",
+      "rata": "tengah"
+    },
+    {
+      "jenis": "grafik",
+      "seri": "cpu",
+      "x": 0.06,
+      "y": 0.44,
+      "w": 0.88,
+      "h": 0.22,
+      "warna": "cyan"
+    },
+    {
+      "jenis": "teks",
+      "isi": "↓ {net.turun}",
+      "x": 0.06,
+      "y": 0.72,
+      "w": 0.44,
+      "h": 0.09,
+      "ukuran": 0.06,
+      "tebal": true,
+      "warna": "teks",
+      "rata": "kiri"
+    },
+    {
+      "jenis": "teks",
+      "isi": "↑ {net.naik}",
+      "x": 0.5,
+      "y": 0.72,
+      "w": 0.44,
+      "h": 0.09,
+      "ukuran": 0.06,
+      "tebal": true,
+      "warna": "teks",
+      "rata": "kanan"
+    },
+    {
+      "jenis": "teks",
+      "isi": "RAM {ram.terpakai} / {ram.total}",
+      "x": 0.06,
+      "y": 0.84,
+      "w": 0.88,
+      "h": 0.08,
+      "ukuran": 0.055,
+      "tebal": false,
+      "warna": "redup",
+      "rata": "kiri"
+    }
+  ],
+  "sumber": {
+    "repo": "philer/polycore",
+    "lisensi": "MIT",
+    "hak": "(c) 2022 Philipp Miller",
+    "catatan": "Tata letak 9 blok ditulis ulang; kode Lua tidak dipakai."
+  },
+  "ukuranSah": [
+    "2x2",
+    "3x2"
+  ]
+}

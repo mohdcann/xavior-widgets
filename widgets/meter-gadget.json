@@ -1,0 +1,157 @@
+{
+  "id": "meter-gadget",
+  "versi": 1,
+  "kategori": "sistem",
+  "nama": {
+    "id": "Meter Gadget",
+    "en": "Gadget Meters",
+    "min": "Meter Gadget"
+  },
+  "ket": {
+    "id": "Meter CPU, RAM, disk, dan jaringan bertumpuk",
+    "en": "Stacked CPU, RAM, disk and network meters",
+    "min": "Meter CPU, RAM, disk, jo jariangan batumpuak"
+  },
+  "latar": "kartu",
+  "bawaan": "2x2",
+  "blok": [
+    {
+      "jenis": "teks",
+      "isi": "CPU",
+      "x": 0.06,
+      "y": 0.08,
+      "w": 0.5,
+      "h": 0.1,
+      "ukuran": 0.075,
+      "tebal": true,
+      "warna": "teks",
+      "rata": "kiri"
+    },
+    {
+      "jenis": "teks",
+      "isi": "{cpu.persen}",
+      "x": 0.5,
+      "y": 0.08,
+      "w": 0.44,
+      "h": 0.1,
+      "ukuran": 0.075,
+      "tebal": true,
+      "warna": "redup",
+      "rata": "kanan"
+    },
+    {
+      "jenis": "bilah",
+      "nilai": "cpu",
+      "x": 0.06,
+      "y": 0.2,
+      "w": 0.88,
+      "h": 0.035,
+      "warna": "cyan"
+    },
+    {
+      "jenis": "teks",
+      "isi": "RAM",
+      "x": 0.06,
+      "y": 0.32,
+      "w": 0.5,
+      "h": 0.1,
+      "ukuran": 0.075,
+      "tebal": true,
+      "warna": "teks",
+      "rata": "kiri"
+    },
+    {
+      "jenis": "teks",
+      "isi": "{ram.persen}",
+      "x": 0.5,
+      "y": 0.32,
+      "w": 0.44,
+      "h": 0.1,
+      "ukuran": 0.075,
+      "tebal": true,
+      "warna": "redup",
+      "rata": "kanan"
+    },
+    {
+      "jenis": "bilah",
+      "nilai": "ram",
+      "x": 0.06,
+      "y": 0.44,
+      "w": 0.88,
+      "h": 0.035,
+      "warna": "hijau"
+    },
+    {
+      "jenis": "teks",
+      "isi": "Disk",
+      "x": 0.06,
+      "y": 0.5599999999999999,
+      "w": 0.5,
+      "h": 0.1,
+      "ukuran": 0.075,
+      "tebal": true,
+      "warna": "teks",
+      "rata": "kiri"
+    },
+    {
+      "jenis": "teks",
+      "isi": "{disk.persen}",
+      "x": 0.5,
+      "y": 0.5599999999999999,
+      "w": 0.44,
+      "h": 0.1,
+      "ukuran": 0.075,
+      "tebal": true,
+      "warna": "redup",
+      "rata": "kanan"
+    },
+    {
+      "jenis": "bilah",
+      "nilai": "disk",
+      "x": 0.06,
+      "y": 0.6799999999999999,
+      "w": 0.88,
+      "h": 0.035,
+      "warna": "jingga"
+    },
+    {
+      "jenis": "teks",
+      "isi": {
+        "id": "Jaringan",
+        "en": "Network",
+        "min": "Jariangan"
+      },
+      "x": 0.06,
+      "y": 0.8,
+      "w": 0.4,
+      "h": 0.1,
+      "ukuran": 0.07,
+      "tebal": true,
+      "warna": "teks",
+      "rata": "kiri"
+    },
+    {
+      "jenis": "teks",
+      "isi": "↓ {net.turun}  ↑ {net.naik}",
+      "x": 0.4,
+      "y": 0.8,
+      "w": 0.54,
+      "h": 0.1,
+      "ukuran": 0.065,
+      "tebal": false,
+      "warna": "redup",
+      "rata": "kanan"
+    }
+  ],
+  "sumber": {
+    "repo": "raiguard/ModernGadgets",
+    "lisensi": "MIT (kode sumber; aset rilis skin CC BY-NC-SA tidak dipakai)",
+    "hak": "(c) 2016-2018 raiguard",
+    "catatan": "Hanya gagasan tata letak meter."
+  },
+  "ukuranSah": [
+    "2x2",
+    "3x2",
+    "2x1"
+  ]
+}
